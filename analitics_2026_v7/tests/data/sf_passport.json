@@ -1,0 +1,190 @@
+{
+  "forecast_question": "Есть ли хотя бы одна тема-кандидат из блока themes, которая встречается в шорт-листах 2026 года минимум у двух из четырёх премий (Hugo, Nebula, Locus, Arthur C. Clarke)?",
+  "resolution_criterion": "Официальные шорт-листы Hugo, Nebula, Locus и Arthur C. Clarke за 2026 год на сайтах премий: по описаниям номинированных книг определяется, у скольких премий встречается каждая тема из themes.",
+  "deadline": "2026-12-31",
+  "geography": "англоязычная художественная фантастика (весь мир)",
+  "subject": "science fiction genre trends 2026",
+  "verification_source": "thehugoawards.org, nebulas.sfwa.org, locusmag.com, clarkeaward.com",
+  "search_query": "\"science fiction\" novels",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "\"science fiction\" novels"
+    },
+    {
+      "label": "премии",
+      "lang": "en",
+      "query": "(\"Hugo Award\" OR \"Nebula Award\" OR \"Locus Award\" OR \"Clarke Award\") shortlist"
+    },
+    {
+      "label": "поджанры",
+      "lang": "en",
+      "query": "(solarpunk OR cli-fi OR LitRPG OR hopepunk OR \"cozy sci-fi\") novels"
+    }
+  ],
+  "entities": [
+    "Hugo Award",
+    "Nebula Award",
+    "Locus Award",
+    "Arthur C. Clarke Award",
+    "Reactor",
+    "Locus Magazine",
+    "Publishers Weekly",
+    "SFFWorld"
+  ],
+  "aliases": [
+    "sci-fi",
+    "SF",
+    "SFF",
+    "speculative fiction"
+  ],
+  "exclude_terms": [
+    "fantasy football",
+    "syfy",
+    "science fiction channel",
+    "movie adaptation",
+    "video game"
+  ],
+  "must_have": [
+    [
+      "science fiction",
+      "sci-fi",
+      "speculative fiction",
+      "fantasy",
+      "Hugo",
+      "Nebula",
+      "Locus",
+      "Clarke"
+    ],
+    [
+      "novel",
+      "book",
+      "author",
+      "shortlist",
+      "finalist",
+      "anthology",
+      "fiction",
+      "story"
+    ]
+  ],
+  "themes": {
+    "Solarpunk": [
+      "solarpunk"
+    ],
+    "Hopepunk": [
+      "hopepunk"
+    ],
+    "Cozy SF": [
+      "cozy sci"
+    ],
+    "LitRPG": [
+      "litrpg"
+    ],
+    "Climate fiction": [
+      "cli-fi",
+      "climate fiction"
+    ],
+    "Biopunk": [
+      "biopunk"
+    ],
+    "Afrofuturism": [
+      "afrofuturis",
+      "african futurism"
+    ],
+    "Decolonial SF": [
+      "decolonial"
+    ],
+    "AI fiction": [
+      "artificial intelligence",
+      "ai fiction"
+    ],
+    "Post-apocalyptic": [
+      "post-apocalypt",
+      "postapocalypt"
+    ],
+    "Space opera": [
+      "space opera"
+    ],
+    "Hard SF": [
+      "hard sci",
+      "hard science fiction"
+    ]
+  },
+  "required_data": [
+    {
+      "name": "Списки номинантов премий за 2026 год",
+      "groups": [
+        [
+          "Hugo",
+          "Nebula",
+          "Locus",
+          "Clarke"
+        ],
+        [
+          "shortlist",
+          "finalists",
+          "nominees",
+          "nominated"
+        ]
+      ]
+    },
+    {
+      "name": "Подтверждение, что шорт-листы 2026 года уже опубликованы",
+      "completion": true,
+      "groups": [
+        [
+          "shortlist",
+          "finalists",
+          "nominees"
+        ],
+        [
+          "announced",
+          "released",
+          "revealed",
+          "2026"
+        ]
+      ]
+    }
+  ],
+  "rss_feeds": [
+    {
+      "url": "https://reactormag.com/feed/",
+      "label": "Reactor (Tor.com)"
+    },
+    {
+      "url": "https://www.sffworld.com/feed/",
+      "label": "SFFWorld"
+    }
+  ],
+  "official_pages": [
+    {
+      "url": "https://nebulas.sfwa.org/9192-2/",
+      "label": "Nebula Awards 2026 (финалисты)"
+    },
+    {
+      "url": "https://clarkeaward.com/",
+      "label": "Arthur C. Clarke Award (сайт премии)"
+    },
+    {
+      "url": "https://www.scifinow.co.uk/books/shortlist-for-2026-arthur-c-clarke-award-announced/",
+      "label": "Clarke Award 2026 (шорт-лист, SciFiNow)"
+    }
+  ],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "evidence_for": [
+    "Тема присутствует в шорт-листах 2026 года у двух и более премий",
+    "Тема часто встречается в обзорах и новинках профильных изданий в 2026 году",
+    "Среди номинантов по теме есть дебютные романы"
+  ],
+  "evidence_against": [
+    "Тема встречается только в шорт-листе одной премии",
+    "Упоминания темы объясняются одной новинкой или одним событием",
+    "Описания номинированных книг не позволяют уверенно отнести их к теме"
+  ],
+  "historical_reference_group": "",
+  "collection_days": 325
+}

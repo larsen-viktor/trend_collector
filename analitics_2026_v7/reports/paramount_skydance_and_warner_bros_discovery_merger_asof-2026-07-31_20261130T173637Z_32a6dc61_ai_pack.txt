@@ -1,0 +1,534 @@
+ЗАДАЧА
+Ты помогаешь сделать смысловую выжимку по автоматически собранным публикациям.
+Ниже: паспорт прогноза, блок «достаточность данных», события по темам и (если есть) ручные материалы.
+Публикации об одном событии скрипт склеил автоматически; склейка неидеальна, поэтому один сюжет
+может быть разбит на несколько событий внутри темы или повторяться на разных языках.
+
+ПРАВИЛА (обязательные)
+1. Используй только данные из этого файла. Свои знания о теме не добавляй.
+2. Каждое утверждение сопровождай ссылкой на событие в квадратных скобках, например [E03].
+3. Помечай тип каждого утверждения: ФАКТ, ЗАЯВЛЕНИЕ (укажи, чьё), МНЕНИЕ, ПРОГНОЗ.
+4. Если событие подтверждено только заголовками, пиши «по заголовку» и не додумывай подробности.
+5. Не придумывай числа. Числа найдены скриптом автоматически: сверяй их с заголовком события.
+6. Если источники противоречат друг другу, покажи оба варианта.
+7. Ссылок на статьи в этом файле нет, открывать их не нужно.
+8. Блок «достаточность данных» построен на совпадении слов из паспорта и не доказывает факт: скрипт не
+   отличает «выполнено» от «планируется». Проверь приведённые предложения: если они говорят о планах,
+   ожиданиях или прошлых демонстрациях, а не о выполнении пункта, так и напиши.
+   Пункты со статусом «найдено только в сторонних источниках, не засчитано» не считай подтверждёнными:
+   пиши «косвенные признаки» или «данных нет».
+9. Блок «оценки рынков прогнозов» это мнения участников рынка. Используй их только как ориентир для
+   сравнения, не как свидетельство.
+10. Первоисточники (документы регуляторов, официальные страницы, расписание запусков) важнее пересказов
+    в СМИ. При расхождении покажи оба варианта. Даты в расписании запусков переносятся.
+11. Блок «динамика тем по месяцам» посчитан скриптом по заголовкам. Утверждения о росте или падении
+    темы основывай на нём (ссылайся как [динамика тем]), сравнивай доли, а не только штуки, и не делай
+    вывода при пометке «мало данных». Числа в этом блоке не пересчитывай и не придумывай.
+12. Блок «словарь тем: частые слова» служебный: он нужен для настройки паспорта, не используй его
+    как факты о теме.
+
+ФОРМАТ ОТВЕТА
+1. Хронология по темам: дата, что произошло, метка, ссылка [E..]. Внутри темы объединяй события одного сюжета.
+2. Что данные говорят по главному вопросу: по каждому пункту критерия разрешения написать «подтверждено в данных», «косвенные признаки» или «данных нет».
+3. Противоречия и неясности.
+4. Чего не хватает и какие первоисточники стоит проверить отдельно.
+
+================================================================
+РЕЖИМ «НА ДАТУ»: данные собраны на дату 2026-07-31; всё позже этой даты отсечено.
+Правило: не используй знания о событиях после этой даты, даже если они тебе известны. Оценивай только по данным ниже.
+Отсечено по as_of: 4 (из них без даты: 0).
+Полные тексты статей не загружались (в них могли быть правки после даты as_of).
+================================================================
+ПАСПОРТ ПРОГНОЗА
+forecast_question: Будет ли до 31 декабря 2026 года официально завершена сделка по объединению Paramount Skydance и Warner Bros. Discovery (юридически закрыта, компании объединены под единым контролем)?
+resolution_criterion: ДА, если до 31.12.2026 стороны официально объявили о закрытии (завершении) сделки по объединению Paramount Skydance и Warner Bros. Discovery, и активы Warner Bros. Discovery перешли под контроль объединённой компании. Подписание соглашения, одобрения советов директоров и акционеров, заявки на регуляторное одобрение, слухи и предложения без закрытия сделки не считаются. Иначе НЕТ.
+deadline: 2026-12-31
+geography: США, Европейский союз, Великобритания; источники на английском языке
+subject: Paramount Skydance and Warner Bros. Discovery merger
+verification_source: пресс-релизы Paramount Skydance и Warner Bros. Discovery, документы SEC, решения Минюста США (DOJ), FTC, FCC и Еврокомиссии
+evidence_for: Совет директоров и акционеры обеих компаний одобряют сделку, согласованы цена и условия; Регуляторы (DOJ, FCC, Еврокомиссия) выдают одобрения без блокирующих условий или сроки рассмотрения укладываются в 2026 год; Финансирование сделки подтверждено, стороны называют конкретную дату закрытия
+evidence_against: Предложения остаются неформальными или отклоняются советом директоров; Регуляторы начинают углублённую проверку или подают иски, сроки сдвигаются за 2026 год; Появляются конкурирующие предложения или сделка с другим покупателем; Акционеры голосуют против или финансирование не закрыто
+historical_reference_group: Крупные медиасделки США с регуляторной проверкой: Disney и 21st Century Fox (2017-2019), AT&T и Time Warner (2016-2018), Warner Media и Discovery (2021-2022), Paramount и Skydance (2024-2025)
+
+================================================================
+ДИНАМИКА ТЕМ ПО МЕСЯЦАМ (подсчёт скриптом по заголовкам публикаций; не по текстам)
+Период: 2025-12-31 … 2026-07-31; половины делятся по дате 2026-04-16.
+Публикация может входить в несколько тем; повторы одного сюжета не склеены, число публикаций не равно числу сюжетов. Доля считается от всех собранных публикаций за ту же половину периода.
+Без даты: 0; вне периода: 0.
+Тема | 2025-12 | 2026-01 | 2026-02 | 2026-03 | 2026-04 | 2026-05 | 2026-06 | 2026-07 | 1-я половина (шт., доля) | 2-я половина (шт., доля) | пометка
+Условия сделки и цена | 0 | 100 | 70 | 11 | 37 | 7 | 33 | 58 | 194, 37.7% | 122, 12.9% | 
+Регуляторы и антитрест | 0 | 7 | 13 | 20 | 18 | 11 | 112 | 74 | 45, 8.7% | 210, 22.2% | 
+Акционеры и советы директоров | 0 | 29 | 17 | 11 | 57 | 1 | 1 | 5 | 59, 11.5% | 62, 6.6% | 
+Конкурирующие предложения | 0 | 118 | 77 | 11 | 5 | 6 | 11 | 2 | 208, 40.4% | 22, 2.3% | 
+Политика и вмешательство | 0 | 7 | 8 | 13 | 5 | 8 | 15 | 8 | 29, 5.6% | 35, 3.7% | 
+Активы и новости (CNN, CBS, HBO) | 0 | 6 | 7 | 17 | 9 | 7 | 19 | 14 | 33, 6.4% | 46, 4.9% | 
+Закрытие сделки | 0 | 0 | 2 | 4 | 5 | 3 | 4 | 54 | 10, 1.9% | 62, 6.6% | 
+Всего публикаций | 0 | 159 | 144 | 114 | 202 | 68 | 270 | 503 | 515 | 945 |
+Оговорка: данные собраны Google News окнами по датам, GDELT и RSS. RSS отдаёт только свежие записи, поэтому рост в последних месяцах может быть эффектом источников. Для выводов о росте сравнивай доли, а не только штуки, и не делай вывода при пометке «мало данных».
+
+================================================================
+СЛОВАРЬ ТЕМ: ЧАСТЫЕ СЛОВА В СОБЫТИЯХ БЕЗ ТЕМЫ «Прочее» (служебный блок для настройки паспорта; событий без темы: 303; слово считается один раз на событие)
+Слова: discovery (42); states (21); block (19); california (18); hollywood (17); legal (15); judge (14); delay (11); ellison (11); david (11); lawsuit (11); pause (9); hold (8); challenge (8); media (8); film (7); gets (6); next (6); general (6); report (6); warns (6); state (6); stop (6); approve (6); attorney (5)
+Пары слов: david ellison (9); ceo david (5); attorney general (5); mark ruffalo (4); cinema united (4); green light (4); federal judge (3); sue block (3); read below (3); plot twist (3); until june (3); state legal (3); legal challenge (3); minded intervene (3); set approve (3)
+
+================================================================
+ЗАПРОСЫ, ПО КОТОРЫМ СОБРАНЫ ДАННЫЕ
+- основной (en): (Paramount OR Skydance) ("Warner Bros" OR WBD) (merger OR acquisition OR deal OR takeover) | Google News: 759 (новых 759), GDELT: 140 (новых 140)
+- регуляторы (en): (Paramount OR Skydance) ("Warner Bros") (antitrust OR DOJ OR FCC OR FTC OR "European Commission" OR approval) | Google News: 474 (новых 267), GDELT: 0 (новых 0)
+- акционеры и финансирование (en): (Paramount OR Skydance) ("Warner Bros" OR WBD) (shareholders OR bid OR offer OR financing OR board) | Google News: 537 (новых 193), GDELT: 191 (новых 95)
+
+================================================================
+СТАТУС ДОПОЛНИТЕЛЬНЫХ ИСТОЧНИКОВ
+- Bloomberg «основной»: ok: записей 100, по теме 33, новых 33
+- Bloomberg «регуляторы»: ok: записей 55, по теме 24, новых 0
+
+================================================================
+СОБЫТИЯ ИЗ НОВОСТЕЙ (период 212 дн.; показано 80 из 716: до 12 на тему по числу источников и все события из блока достаточности; остальные есть в JSON-отчёте)
+
+=== ТЕМА: Условия сделки и цена (показано 12 из 145) ===
+
+[E07] 2026-01-07 … 2026-01-08 | источников: 28 | публикаций: 32
+  Заголовок: Warner Bros rejects Paramount bid again, tells shareholders to support Netflix offer
+  Другие заголовки: Warner Bros rejects revised Paramount bid, sticks with Netflix | Warner Bros again rejects latest hostile bid from Paramount | Warner Bros. Discovery Rejects Paramount's Latest Takeover Offer
+  Источники: Reuters, CNBC, NBC News, PBS, Al Jazeera, Variety, CNN, The Hollywood Reporter
+  Числа в заголовках: $108; $108bn; $87 billion; $108 billion; $30
+
+[E14] 2026-01-12 … 2026-01-15 | источников: 11 | публикаций: 12
+  Заголовок: Paramount Skydance sues Warner Bros. Discovery in hostile takeover attempt
+  Другие заголовки: Paramount Skydance Sues Warner Bros. Discovery, Seeking Financial Details of Netflix Deal | Paramount Skydance steps up hostile bid for Warner Bros Discovery with law suit | Paramount sues Warner Bros for Netflix deal details, plans proxy fight
+  Источники: Variety, CNBC, Sky News, Reuters, Hypebeast, afaqs!, Yahoo Finance, Bloomberg.com
+
+[E05] 2026-01-20 … 2026-01-22 | источников: 30 | публикаций: 32
+  Заголовок: Netflix Revamps Its Warner Bros. Bid, Seeking to Thwart Paramount
+  Другие заголовки: Netflix intensifies bid for Warner Bros making its $72 billion offer all cash | Netflix sweetens Warner Bros bid with all-cash offer to block Paramount | Netflix Upgrades Warner Bros. Deal to All Cash; Shareholders to Vote on $83 Billion Sale by April
+  Источники: CNBC, Bloomberg.com, The New York Times, AP News, The Guardian, Variety, Forbes, Los Angeles Times
+  Числа в заголовках: $72 billion; $83 Billion; $8.2 Billion
+
+[E10] 2026-02-10 … 2026-02-11 | источников: 12 | публикаций: 15
+  Заголовок: Paramount sweetens Warner Bros bid with offer to pay Netflix break-up cost, other fees
+  Другие заголовки: Paramount Sweetens Offer For Warner Bros. Discovery | Paramount sweetens its offer for Warner Bros. Discovery | Paramount Sweetens Warner Bros. Discovery Bid, Offers to Pay $2.8 Billion Netflix Termination Fee
+  Источники: Reuters, Deadline, Los Angeles Times, TheWrap, The Economic Times, Awful Announcing, Variety, The Hollywood Reporter
+  Числа в заголовках: $2.8 Billion
+
+[E09] 2026-02-15 … 2026-02-17 | источников: 15 | публикаций: 19
+  Заголовок: Warner Bros. may reopen sale talks with Paramount following new deal terms, Bloomberg reports
+  Другие заголовки: Warner Bros. May Reopen Deal Talks With Paramount | Warner Bros Discovery weighs new sale talks after fresh Paramount offer | Warner Bros Discovery considers reopening Paramount talks after revised offer
+  Источники: CNBC, Bloomberg.com, Storyboard18, The Guardian, The New York Times, CBS News, Variety, Axios
+
+[E22] 2026-02-17 … 2026-02-19 | источников: 7 | публикаций: 7
+  Заголовок: Warner Bros rejects revised Paramount bid, but remains open to a final offer
+  Другие заголовки: Warner Bros gives Paramount seven days to make ‘best and final’ offer | Warner Bros. Discovery Sets Date for Netflix Deal Vote, Looks to Pry “Best and Final” Offer From Paramount | Warner Bros. Discovery gives Paramount one week to present its ‘best and final’ offer
+  Источники: Reuters, The Guardian, The Hollywood Reporter, The Verge, Facebook, TheWrap, Yahoo Finance
+
+[E12] 2026-02-24 … 2026-02-27 | источников: 11 | публикаций: 19
+  Заголовок: WBD says Paramount raised its bid to $31 per share, board will weigh offer against Netflix deal
+  Другие заголовки: Paramount has raised its takeover offer to $31 per share, Warner Bros. says | Warner Bros. Discovery Says Paramount Has Upped Bid to $31 Per Share | David Ellison's Paramount Skydance has revised its bid as it battles Netflix for Warner Bros. Discovery
+  Источники: CNBC, Variety, PBS, Business Insider, The Guardian, BBC, The New York Times, About Netflix
+  Числа в заголовках: $31; $111bn; $83 billion
+
+[E15] 2026-03-16 … 2026-03-20 | источников: 10 | публикаций: 14
+  Заголовок: David Zaslav Payout For WBD-Paramount Merger Unveiled
+  Другие заголовки: Beyond David Zaslav, WBD Execs & Financial Advisers Also Poised For 9-Figure Merger Paydays | David Zaslav Celebrates WBD Final Pre-Merger Oscars With 'One Battle' | David Zaslav to Receive More Than $550 Million in Compensation Related to Warner Bros.-Paramount Merger
+  Источники: Deadline, New York Post, CNBC, Variety, Yahoo Finance, The Guardian, Forbes, Variety Australia
+  Числа в заголовках: $550 Million; $887 million; $700m; $887 Million; $550 million; $800M
+
+[E20] 2026-03-26 … 2026-03-27 | источников: 8 | публикаций: 8
+  Заголовок: Warner Bros shareholders to vote on $110 billion Paramount merger on April 23
+  Другие заголовки: Warner Bros. Discovery Sets April 23 Vote on Paramount Mega Deal | Warner Bros. Discovery Sets Date for Shareholder Vote on Paramount Skydance Merger | Warner Bros. Discovery Sets Paramount Merger Shareholder Vote
+  Источники: Reuters, The Hollywood Reporter, Variety, TheWrap, Mexico Business News, Screen Daily, Realscreen, Arise News
+  Числа в заголовках: $110 billion; 23 Vote; $108.4 Billion; $110bn
+
+[E13] 2026-04-05 … 2026-04-07 | источников: 11 | публикаций: 12
+  Заголовок: Paramount in talks for Gulf backing in Warner takeover, WSJ reports
+  Другие заголовки: Exclusive | Middle East Gulf Funds Agree to Back Paramount’s $81 Billion Takeover of Warner Bros. Discovery | Middle East Sovereign Wealth Funds Will Back Paramount’s Final Deal for Warner Bros. | Paramount eyes $24 billion Saudi backing for Warner Bros. Discovery takeover
+  Источники: Deadline, Reuters, WSJ, The Hollywood Reporter, The American Bazaar, MediaNews4U, Facebook, New York Post
+  Числа в заголовках: $81 Billion; $24 billion; $24; 11%
+
+[E19] 2026-06-05 … 2026-06-07 | источников: 8 | публикаций: 8
+  Заголовок: EXCLUSIVE: US states preparing lawsuit to block Paramount's acquisition of Warner Bros, sources say
+  Другие заголовки: State AGs Preparing Lawsuit to Block Paramount-Warner Bros. Merger | Group of states prepare lawsuit to block Paramount's acquisition of Warner Bros. Discovery | Paramount’s Warner Bros. acquisition faces lawsuit from states as Hollywood frets over deal: report
+  Источники: Reuters, TheWrap, CNBC, New York Post, Arise News, TIKR.com, Mashable SEA, Storyboard18
+  Числа в заголовках: $110 billion
+
+[E17] 2026-06-30 | источников: 8 | публикаций: 8
+  Заголовок: UK may intervene in $110 billion Paramount-Warner Bros Discovery deal
+  Другие заголовки: UK government may ‘intervene’ in Paramount’s $110 billion takeover of Warner Bros | U.K. Government Likely to Intervene in Paramount’s Warner Bros. Discovery Takeover | UK ‘minded’ to intervene in Paramount’s $110bn takeover of Warner Bros Discovery
+  Источники: Reuters, The Hill, The Hollywood Reporter, The Guardian, The Independent, Los Angeles Times, NBC News, France 24
+  Числа в заголовках: $110 billion; $110bn
+
+  … ещё 133 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Регуляторы и антитрест (показано 12 из 118) ===
+
+[E30] 2026-03-12 | источников: 5 | публикаций: 5
+  Заголовок: Teamsters: Without Worker Protections, DOJ Must Block Paramount-Warner Merger
+  Другие заголовки: Teamsters Union Urges DOJ to Block Paramount's Warner Bros. Deal | Teamsters Call For DOJ To Block Paramount-Warner Bros. Merger | Teamsters urge DOJ to block Paramount's Warner Bros. merger
+  Источники: International Brotherhood of Teamsters, Variety, Deadline, Engadget, The Hollywood Reporter
+
+[E56] 2026-04-27 | источников: 3 | публикаций: 3
+  Заголовок: Paramount seeks FCC approval for foreign investors backing Warner Bros acquisition
+  Другие заголовки: Paramount seeks FCC approval for foreign investors in Warner Bros. deal
+  Источники: Reuters, Quartz, Yahoo Finance
+
+[E29] 2026-05-21 … 2026-05-23 | источников: 5 | публикаций: 5
+  Заголовок: Senate Democrats Implore FCC Chair to Conduct ‘Rigorous’ Review of Paramount-Warner Bros. Merger Foreign Investment: Deal ‘Raises National Security Alarms’
+  Другие заголовки: Democratic senators raise alarm over foreign investment in Paramount, Warner Bros merger | Senate Democrats Warn FCC Over Foreign Influence In Paramount-WBD Deal | Democrat Lawmakers Ask FCC to Scrutinize Foreign Funding of Paramount/WBD Merger
+  Источники: Variety, Reuters, Deadline, Media Play News, Awful Announcing
+
+[E18] 2026-06-08 … 2026-06-10 | источников: 8 | публикаций: 8
+  Заголовок: Paramount Accuses Netflix of ‘Scorched-Earth Campaign,’ Rebuffs Teamsters’ WBD Merger Concerns
+  Другие заголовки: Paramount Accuses Netflix of ‘Panic-Level’ ‘Scorched-Earth Campaign’ to ‘Poison’ Regulators Against Warner Bros. Deal; Netflix Calls Claims ‘Absurd’ | Paramount Accuses Netflix Of “Scorched Earth Campaign” To Derail WBD Deal, Streamer Calls That “Absurd” | Netflix rejects “absurd” Paramount claim of “scorched-earth” campaign over WBD merger
+  Источники: TheWrap, Variety, Deadline, Screen Daily, Ars Technica, Comic Book Resources, NBC News, TheRichest
+  Числа в заголовках: $110
+
+[E03] 2026-06-11 … 2026-06-20 | источников: 52 | публикаций: 56
+  Заголовок: ACCC clears Paramount Skydance–Warner Bros. Discovery merger
+  Другие заголовки: DOJ approves Paramount Skydance-Warner Bros. Discovery merger | Paramount Skydance merger with Warner Bros. Discovery won't harm competition, consumers, DOJ says | Justice Department approves Paramount’s acquisition of Warner Bros.
+  Источники: The Washington Post, CNBC, Reuters, Yahoo Finance, IF Magazine, Axios, Politico, The Guardian
+  Числа в заголовках: $111bn; $111; $110 Billion; $111 billion; $110 billion; $110bn
+
+[E31] 2026-06-12 … 2026-06-16 | источников: 4 | публикаций: 5
+  Заголовок: Trump’s DOJ approves Paramount-Warner Bros. merger, as potential state lawsuits loom | CNN Business
+  Другие заголовки: Trump’s DOJ approves Paramount- Warner Bros. merger | CNN Business | DOJ Approves Paramount-Warner Bros. Merger Amid Fears Trump Allies Will Tighten Grip on Media | ‘Reeks of Corruption’: Top DOJ Officials Reportedly Cleared Paramount-Warner Bros. Merger Before Staff Lawyers, Who Were ‘Leaning’ Toward Antitrust Lawsuit, Could Object
+  Источники: CNN, Democracy Now!, Variety, Common Dreams
+
+[E24] 2026-06-19 … 2026-06-20 | источников: 6 | публикаций: 6
+  Заголовок: Democratic Senators Urge FCC to Block Closing of Paramount-Warner Bros. Merger Until Review of Deal’s Foreign Investment Concludes
+  Другие заголовки: Senators Call On FCC To Prevent Paramount-WBD Merger From Closing | Dem senators call on FCC to pause Paramount-Warner Bros deal on national security grounds | Dem senators urge FCC to pause Paramount-Warner Bros Discovery merger over foreign investor concerns
+  Источники: Variety, Deadline, The Hill, Fox Business, Tippah News, | Cord Cutters News
+
+[E36] 2026-06-24 … 2026-06-25 | источников: 4 | публикаций: 4
+  Заголовок: Paramount-Warner Bros. Merger Set to Clear European Union Regulatory Hurdle (Report)
+  Другие заголовки: Paramount-Warner Merger Reportedly Set To Clear EU Antitrust Hurdles — But With Caveats | EU Set to Clear Paramount-Warner Bros. Discovery Merger After Antitrust Concessions
+  Источники: Variety, Deadline, PYMNTS.com, Variety Australia
+
+[E47] 2026-07-01 … 2026-07-02 | источников: 3 | публикаций: 3
+  Заголовок: Paramount to Exit Universal Distribution Joint Venture to Win EU Approval for Warner Bros. Merger
+  Другие заголовки: Paramount to Exit Universal UIP Venture for EU Approval of Merger | Paramount Set to Exit Universal Joint Venture as Condition for EU Approval of Mega-Merger With Warner Bros. Discovery
+  Источники: The Hollywood Reporter, Variety, Variety Australia
+
+[E27] 2026-07-22 … 2026-07-23 | источников: 5 | публикаций: 5
+  Заголовок: Paramount £80bn takeover of Warner Brothers a step closer after EU approval | Media
+  Другие заголовки: Paramount £80bn takeover of Warner Brothers a step closer after EU approval | Paramount’s £80bn takeover of Warner Brothers a step closer after EU approval | Paramount's takeover of Warner Bros. Discovery has taken a major step forward after securing approval from the European Union's antitrust authority. Read more below.
+  Источники: theguardian.com, aol.co.uk, The Guardian, Facebook, Variety
+  Числа в заголовках: £80bn
+  Ссылка: https://www.theguardian.com/media/2026/jul/22/paramount-skydance-takeover-warner-brothers-eu-approval
+
+[E26] 2026-07-28 … 2026-07-31 | источников: 5 | публикаций: 6
+  Заголовок: Ari Emanuel Backs Paramount-WBD Deal In WSJ Op-Ed, Blasts States’ Antitrust Lawsuit As “Trash”
+  Другие заголовки: Hollywood Mogul Ari Emanuel Backs Paramount - Warner Bros . Merger | Ari Emanuel Urges State AGs to Drop Paramount - WBD Lawsuit | Ari Emanuel Blasts State  Trash  Lawsuit Aimed at Blocking Paramount - Warner Bros . Merger , Claims It Threatens to  Destroy  Competition
+  Источники: thewrap.com, Deadline, breitbart.com, variety.com, TheWrap
+  Ссылка: https://www.breitbart.com/entertainment/2026/07/29/hollywood-mogul-ari-emanuel-backs-paramount-warner-bros-merger/
+
+[E21] 2026-07-31 | источников: 7 | публикаций: 7
+  Заголовок: Warner Bros Antitrust Trial : Paramount Wants 2026 , States Want 2027
+  Другие заголовки: Paramount Wants November Antitrust Trial as States Seek April 2027 | Paramount Seeks Antitrust Trial in November, While States Ask for April 2027 | Warner Bros Antitrust Trial: Paramount Wants 2026, States Want 2027
+  Источники: bleedingcool.com, variety.com, Variety, Bleeding Cool News, TheWrap, Cosmic Book News, Bloomberg
+  Числа в заголовках: $7 Million
+  Ссылка: https://bleedingcool.com/tv/warner-bros-antitrust-trial-paramount-wants-2026-states-want-2027/
+
+  … ещё 106 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Акционеры и советы директоров (показано 9 из 25) ===
+
+[E113] 2026-02-17 | источников: 2 | публикаций: 2
+  Заголовок: Warner Bros to Engage With Paramount but Recommends Netflix Deal at March 20 Shareholder Vote
+  Другие заголовки: WBD Starting Talks With Paramount But Sets March Shareholder Vote On Netflix Deal As Plot Thickens
+  Источники: Variety, Deadline
+
+[E103] 2026-03-25 … 2026-03-26 | источников: 2 | публикаций: 2
+  Заголовок: Los Angeles County Supervisors Order Analysis Of Impact Of Paramount-Warner Bros. Discovery Merger
+  Другие заголовки: Los Angeles County board votes to analyze Paramount and Warner Bros. Discovery merger's job impact
+  Источники: Deadline, Fox Business
+
+[E57] 2026-04-13 … 2026-04-17 | источников: 3 | публикаций: 3
+  Заголовок: Paramount Skydance/Warner Bros. Discovery: Booker Schedules Wednesday Hearing on Deal Featuring Labor, Media Witnesses
+  Другие заголовки: Cory Booker To Hold Hearing On Paramount-Warner Bros. Discovery Merger | ICYMI: Booker Holds Forum on Risks of Paramount–Skydance / Warner Bros. Discovery Merger Ahead of Shareholder Vote
+  Источники: The Capitol Forum, Deadline, US Senator Cory Booker (.gov)
+
+[E04] 2026-04-22 … 2026-04-29 | источников: 46 | публикаций: 54
+  Заголовок: Flurry Of Protests As WBD Shareholders Set To Vote On Paramount Merger
+  Другие заголовки: WBD Shareholder Vote Shows 'Cracks in Their Armor' Over Paramount, Block the Merger Group Says: 'Not a Done Deal' | New York Mayor Zohran Mamdani Says Paramount-WBD Merger “Must Be Stopped” Ahead Of Key Shareholder Vote | Warner Bros Shareholders Approve Paramount Merger, Vote Against Zaslav Pay Package
+  Источники: Deadline, TheWrap, Business Insider, NBC News, NPR, Quartz, Variety, CNBC
+  Числа в заголовках: $110bn; $110; $111; $81 billion; $111bn; 17%; 82%; $110 billion
+
+[E369] 2026-06-08 | источников: 1 | публикаций: 1
+  Заголовок: ISS urges Warner Bros shareholders to reject executive pay tied to Paramount merger
+  Источники: Reuters
+
+[E226] 2026-07-16 | источников: 1 | публикаций: 1
+  Заголовок: Shareholder seeks to block Paramount’s Warner Bros deal over alleged fiduciary breaches
+  Источники: ICLG
+
+[E228] 2026-07-16 | источников: 1 | публикаций: 1
+  Заголовок: Paramount shareholder sues Ellisons over alleged Trump deal tied to WBD takeover
+  Источники: NewscastStudio
+
+[E198] 2026-07-21 | источников: 1 | публикаций: 1
+  Заголовок: Board Approves Horvath Motion to Support Challenge to Paramount-Warner Bros. Merger
+  Источники: Los Angeles County Supervisor Lindsey P. Horvath (.gov)
+
+[E33] 2026-07-27 … 2026-07-29 | источников: 4 | публикаций: 4
+  Заголовок: SAG - AFTRA Opposes Paramount - WBD Deal But Doesnt Join WGA Lawsuit
+  Другие заголовки: SAG - AFTRA Backs WGA Opposition to Paramount - WBD Merger | SAG-AFTRA Board Adopts Resolution Opposing Paramount-WBD Deal But Stops Short Of Joining WGA Lawsuit | SAG - AFTRA Opposes Paramount - Warner Bros . Discovery Merger
+  Источники: deadline.com, thewrap.com, Deadline, lamag.com
+  Ссылка: https://deadline.com/2026/07/sag-aftra-resolution-opposing-paramount-wbd-deal-no-lawsuit-1237004795/
+
+  … ещё 16 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Конкурирующие предложения (показано 8 из 52) ===
+
+[E119] 2026-01-09 | источников: 2 | публикаций: 2
+  Заголовок: Paramount Tells Lawmakers That Netflix-WBD Merger Is “Presumptively Unlawful”
+  Другие заголовки: Paramount Says Netflix-WBD Deal Is ‘Presumptively Unlawful’
+  Источники: Deadline, Front Office Sports
+
+[E41] 2026-01-16 … 2026-01-17 | источников: 4 | публикаций: 4
+  Заголовок: Donald Trump Bought at Least $1 Million in Netflix, Warner Bros. Discovery Bonds Following Their Deal Announcement
+  Другие заголовки: Trump bought $1M in Netflix, Warner Bros. bonds after merger announcement | Trump bought up to $1M in bonds from Netflix and Warner Bros days after merger was announced | Trump buys $1m in Netflix and Warner Bros bonds days after saying he’ll ‘be involved’ in merger
+  Источники: Variety, The Washington Post, The Independent, The Guardian
+  Числа в заголовках: $1 Million; $1M; $1m
+
+[E62] 2026-02-03 | источников: 3 | публикаций: 3
+  Заголовок: Netflix struggles to defend Warner Bros merger at US Senate hearing
+  Другие заголовки: Netflix co-CEO faces grilling by US Senate panel over Warner Bros deal | Netflix co-CEO Ted Sarandos faces Senate hearing over massive $72B Warner Bros takeover deal
+  Источники: BBC, Reuters, Fox Business
+  Числа в заголовках: $72
+
+[E45] 2026-02-19 … 2026-02-21 | источников: 3 | публикаций: 4
+  Заголовок: James Cameron Sounds Alarm Over Netflix-Warner Bros. Deal, Backs Paramount
+  Другие заголовки: Netflix Says Warner Bros. Acquisition Would Put ‘More’ Movies In Theaters | James Cameron To Senator: Netflix-Warner Bros Deal Would Threaten Movie Theaters | Mark Ruffalo Questions James Cameron’s Disapproval of Netflix-Warner Bros. Deal, Support of Paramount
+  Источники: The Hollywood Reporter, Forbes, Deadline
+
+[E385] 2026-06-04 | источников: 1 | публикаций: 1
+  Заголовок: Warner Bros reopens door to Paramount, putting Netflix deal in doubt
+  Источники: PressReader
+
+[E367] 2026-06-08 | источников: 1 | публикаций: 1
+  Заголовок: Paramount blasts Netflix, pushes back on Teamsters’ warnings about Warner Bros. deal
+  Источники: Politico
+
+[E310] 2026-06-19 | источников: 1 | публикаций: 1
+  Заголовок: Paramount accuses Netflix of targeting its $110B Warner Bros. Discovery merger
+  Источники: 3DVF
+  Числа в заголовках: $110
+
+[E269] 2026-07-03 | источников: 1 | публикаций: 1
+  Заголовок: Paramount Warner Deal & Comcast: International Insider
+  Источники: Deadline
+
+  … ещё 44 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Политика и вмешательство (показано 8 из 19) ===
+
+[E109] 2026-03-16 | источников: 2 | публикаций: 2
+  Заголовок: Jane Fonda slams Paramount-WBD merger, warns CNN will 'have to cave' to Trump
+  Другие заголовки: Jane Fonda slams Paramount-WBD merger, warns CNN will ‘have to cave’ to Trump
+  Источники: Fox News, 930 WFMD Free Talk
+
+[E107] 2026-03-19 | источников: 2 | публикаций: 2
+  Заголовок: David Ellison Says In Letter To Lawmakers He Expects Paramount-WBD Merger To Support Job Creation
+  Другие заголовки: David Ellison addresses California lawmakers’ Warner Bros. merger concerns
+  Источники: Deadline, Spectrum News
+
+[E417] 2026-05-20 | источников: 1 | публикаций: 1
+  Заголовок: Karen Bass Q&A On Trump Backing Pratt, Paramount-WBD Deal, Hollywood Jobs & More
+  Источники: Deadline
+
+[E390] 2026-06-02 | источников: 1 | публикаций: 1
+  Заголовок: Paramount’s Anticompetitive Merger With Warner Bros. Is Fueled by Investments From Regimes With Deep Trump Ties
+  Источники: Center for American Progress
+
+[E342] 2026-06-12 | источников: 1 | публикаций: 1
+  Заголовок: Trump Administration Signs Off on Paramount-WBD Merger
+  Источники: Front Office Sports
+
+[E259] 2026-07-09 | источников: 1 | публикаций: 1
+  Заголовок: Oregon is only state to try to pause Paramount acquisition of Warner Bros., a deal blessed by Trump administr
+  Источники: OregonLive.com
+
+[E160] 2026-07-25 | источников: 1 | публикаций: 1
+  Заголовок: Trump Touts Ellison Relationship Hours After Paramount Delays Warner Merger
+  Источники: thewrap.com
+  Ссылка: https://www.thewrap.com/industry-news/deals-ma/trump-david-ellison-shoutout-white-house-correspondents-dinner-speech/
+
+[E138] 2026-07-27 | источников: 1 | публикаций: 1
+  Заголовок: Spencer Pratt Calls Marvel Stars  Political Hack Over Studio Merger
+  Источники: intouchweekly.com
+  Ссылка: https://intouchweekly.com/spencer-pratt-fires-off-at-marvel-stars-opposing-the-paramount-warner-bros-merger-political-hacks/
+
+  … ещё 11 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Активы и новости (CNN, CBS, HBO) (показано 12 из 41) ===
+
+[E110] 2026-03-16 | источников: 2 | публикаций: 2
+  Заголовок: Jane Fonda Jokes She ‘Slept With the Guy’ Who Created CNN While Slamming Paramount Merger
+  Другие заголовки: Jane Fonda Condemns Paramount Merger, Jokes She Has a ‘Personal Stake’ Since She ‘Slept’ With CNN Creator
+  Источники: Us Weekly, nationalenquirer.com
+
+[E358] 2026-06-10 | источников: 1 | публикаций: 1
+  Заголовок: Bari Weiss expected to extend takeover to CNN once Warner Bros-Paramount deal final | RISING
+  Источники: The Hill
+
+[E90] 2026-06-13 … 2026-06-16 | источников: 2 | публикаций: 2
+  Заголовок: Paramount Honcho Blames Opposition to WBD-CNN Mega-Merger on Antisemitism Amid Deal Scrutiny
+  Другие заголовки: Paramount alleges that antisemitism is part of WBD merger opposition
+  Источники: Mediaite, Axios
+
+[E299] 2026-06-24 | источников: 1 | публикаций: 1
+  Заголовок: Warner-Paramount merger could mean job cuts at CNN, other Turner networks
+  Источники: The Atlanta Journal-Constitution
+
+[E286] 2026-06-25 | источников: 1 | публикаций: 1
+  Заголовок: Harry Potter Officially Lands Major New Paramount Release Deal Amid WBD Merger & HBO Series
+  Источники: ScreenRant
+
+[E288] 2026-06-25 | источников: 1 | публикаций: 1
+  Заголовок: Note on Possibility of AEW Having Its TV Specials On CBS Following Paramount-WBD Merger
+  Источники: 411Mania.
+
+[E262] 2026-07-09 | источников: 1 | публикаций: 1
+  Заголовок: Jeff Zucker Stays Mum on Paramount-WBD, CNN Drama as He Completes His Own Merger
+  Источники: TheWrap
+
+[E02] 2026-07-12 … 2026-07-22 | источников: 60 | публикаций: 72
+  Заголовок: States Prepare Lawsuit to Block Paramount’s Merger With Warner Bros.
+  Другие заголовки: Paramount, WBD hit with lawsuit from 12 states, including California, to block merger | California, 11 other states sue to block Paramount’s Warner Bros. deal | 12 state AGs sue Paramount Skydance in an attempt to block its Warner Bros. Discovery deal
+  Источники: Variety, Facebook, The New York Times, CNBC, Deadline, The Hollywood Reporter, NPR, Complex
+  Числа в заголовках: $110; $111 Billion; $110 billion; $110bn; $111; $110 Billion; $81; $100 billion
+
+[E250] 2026-07-13 | источников: 1 | публикаций: 1
+  Заголовок: Paramount and Warner Bros. merger faces massive lawsuit—here’s what it means for streaming
+  Источники: How-To Geek
+
+[E200] 2026-07-20 | источников: 1 | публикаций: 1
+  Заголовок: Paramount–WBD merger on pause. So, what now? | CNN Business
+  Источники: CNN
+
+[E46] 2026-07-23 … 2026-07-25 | источников: 3 | публикаций: 3
+  Заголовок: Judge temporarily halts Paramount-Warner Bros. Discovery merger
+  Другие заголовки: Judge temporarily halts Paramount and Warner merger , granting state request
+  Источники: CBS News, kcby.com, kpic.com
+  Ссылка: https://kcby.com/news/nation-world/judge-says-paramount-and-warner-must-halt-merger-for-at-least-two-weeks-granting-states-oregon-dan-rayfield-local-national-business-monopoly-anti-trust
+
+[E123] 2026-07-31 | источников: 1 | публикаций: 1
+  Заголовок: CBS-NFL Renewal Urgency Eases With Paramount-Warner Deal Stalled
+  Источники: Sportico.com
+
+  … ещё 29 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Закрытие сделки (показано 7 из 13) ===
+
+[E96] 2026-05-19 … 2026-05-20 | источников: 2 | публикаций: 2
+  Заголовок: Paramount Hopes to Finalize Warner Bros. Merger as Early as July | Report
+  Другие заголовки: Paramount aims to finalize Warner Bros. Discovery deal as soon as July: report
+  Источники: TheWrap, New York Post
+
+[E291] 2026-06-24 | источников: 1 | публикаций: 1
+  Заголовок: Paramount-Warner Bros. Discovery Merger Inches Closer to a Done Deal
+  Источники: The Hollywood Reporter
+
+[E80] 2026-07-08 … 2026-07-09 | источников: 2 | публикаций: 2
+  Заголовок: Paramount will not close its Warner Bros deal before July 22 amid Oregon probe
+  Источники: Yahoo Finance, Reuters
+
+[E257] 2026-07-09 | источников: 1 | публикаций: 1
+  Заголовок: Paramount agrees to delay closing on WBD deal amid state scrutiny
+  Источники: NewscastStudio
+
+[E77] 2026-07-14 | источников: 2 | публикаций: 2
+  Заголовок: Paramount still plans to close WBD merger by end of September despite lawsuit
+  Другие заголовки: Paramount Lawyer Still Expects WBD Merger To Close On Time Despite Lawsuits
+  Источники: CNBC, Deadline
+
+[E01] 2026-07-24 … 2026-07-29 | источников: 120 | публикаций: 121
+  Заголовок: Paramount agrees to delay closing its Warner Bros buyout for months while judge considers challenge
+  Другие заголовки: Paramount delays closing Warner buyout while judge considers state challenge | Paramount agrees to delay closing Warner Bros . buyout for months while judge considers state challenge | Paramount Agrees To Delay Warner Bros . Discovery Deal Until 2027 Amid Antitrust Suit
+  Источники: medicinehatnews.com, dailycamera.com, postregister.com, dailynews.com, dailydemocrat.com, sun-sentinel.com, pottsmerc.com, orlandosentinel.com
+  Числа в заголовках: $110bn; $60 Million
+  Ссылка: https://www.dailycamera.com/2026/07/24/warner-bros-delay/
+
+[E148] 2026-07-27 | источников: 1 | публикаций: 1
+  Заголовок: Paramount CEO Is ‘Highly Confident’ Warner Bros. Deal Will Close
+  Источники: Bloomberg
+
+  … ещё 6 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Прочее (показано 12 из 303) ===
+
+[E06] 2026-04-13 … 2026-04-16 | источников: 29 | публикаций: 30
+  Заголовок: Hollywood stars sign open letter opposing Paramount-Warner Bros deal
+  Другие заголовки: Hollywood Heavyweights Sign Letter Opposing Paramount’s Deal for Warner Bros. | Hollywood Signs Open Letter Protesting Paramount-Warner Bros Deal | Hollywood heavyweights voice 'unequivocal opposition' to Paramount-Warner merger in open letter
+  Источники: Variety, Reuters, The New York Times, AP News, Deadline, ABC News - Breaking News, Latest News and Videos, NBC News, Los Angeles Times
+
+[E32] 2026-04-14 … 2026-04-15 | источников: 4 | публикаций: 5
+  Заголовок: David Ellison Invited to Testify at Hearing Over Paramount-Warner Bros. Merger
+  Другие заголовки: Cory Booker Still Wants David Ellison To Testify On Paramount-WBD Merger | Paramount CEO David Ellison Can't Attend Senate Hearing on Warner Bros. Merger Because of Death in the Family | David Ellison Won’t Appear at Senate Hearing Over Warner Bros. Deal Due to a Death in the Family
+  Источники: The Hollywood Reporter, Deadline, Variety, TheWrap
+
+[E39] 2026-06-05 … 2026-06-06 | источников: 4 | публикаций: 4
+  Заголовок: California and other states may sue to block Paramount-Warner Bros. deal
+  Другие заголовки: States may sue to prevent Paramount, Warner Bros. merger | US States Are Reportedly Planning To Sue To Block Paramount's Warner Bros. Takeover | US States Will Sue Paramount to Prevent Warner Bros. Merger
+  Источники: Los Angeles Times, upi, Engadget, Gizmodo
+
+[E50] 2026-06-18 … 2026-06-21 | источников: 3 | публикаций: 3
+  Заголовок: LA County Warns Paramount-Warner Bros. Merger Puts Nearly 2,500 Local Jobs at Risk
+  Другие заголовки: LA County report: Paramount-Warner Bros. merger will put 2,500 local jobs at risk | Paramount-Warner Bros. Merger Could Cost LA County Nearly 2,500 Jobs, Report Finds
+  Источники: TheWrap, Los Angeles Daily News, Patch
+  Числа в заголовках: 2,500 Jobs
+
+[E49] 2026-06-25 | источников: 3 | публикаций: 3
+  Заголовок: Paramount Nabs ‘Harry Potter,’ ‘Fantastic Beasts’ in Exclusive TV Licensing Deal
+  Другие заголовки: Paramount Snags ‘Harry Potter’ in Exclusive Linear Licensing Deal | PARAMOUNT NETWORKS LAND “HARRY POTTER” IN EXCLUSIVE U.S. LINEAR LICENSING DEAL FOR WARNER BROS.’ ICONIC FILM FRANCHISE
+  Источники: The Hollywood Reporter, TheWrap, Paramount Press Express
+
+[E35] 2026-07-07 … 2026-07-10 | источников: 4 | публикаций: 4
+  Заголовок: Oregon Attorney General Asks A Judge to Compel Paramount Compliance in Warner Bros. Discovery Acquisition Probe
+  Другие заголовки: Oregon Attorney General Seeks 60-Day Delay Of Paramount’s Acquisition Of Warner Bros. Discovery | Oregon attorney general launches legal attack on the Paramount/Warner Bros. merger | Oregon Attorney General Drops Motion to Delay Paramount-Warner Bros. Merger
+  Источники: | Cord Cutters News, Deadline, A.V. Club, Variety
+
+[E28] 2026-07-08 … 2026-07-09 | источников: 5 | публикаций: 5
+  Заголовок: US states could sue next week to block Paramount-Warner Bros deal, sources say
+  Другие заголовки: EXCLUSIVE: US states could sue next week to block Paramount-Warner Bros deal, sources say | US states may sue to block Paramount’s $110B acquisition of Warner Bros. Discovery | US states poised to sue next week to block Paramount-Warner Bros merger: Here’s why
+  Источники: Yahoo Finance, Reuters, Crypto Briefing, Yahoo! Finance Canada, The News International
+  Числа в заголовках: $110
+
+[E16] 2026-07-20 … 2026-07-27 | источников: 10 | публикаций: 13
+  Заголовок: Paramount-WBD merger on hold after judge grants temporary restraining order
+  Другие заголовки: Paramount and Warner Bros. merger hit with temporary restraining order | Paramount's WBD deal is on pause after judge orders a merger delay | Calif. Federal Judge Pauses Paramount-WBD Merger
+  Источники: Business Insider, Deadline, thenews.com.pk, Fox Business, CNBC, TVTechnology, Free Press, mynewsla.com
+  Числа в заголовках: $110
+  Ссылка: https://mynewsla.com/hollywood/2026/07/23/paramount-warner-bros-discovery-merger-on-hold-for-additional-14-days/
+
+[E34] 2026-07-20 | источников: 4 | публикаций: 4
+  Заголовок: Judge pauses Paramount-Warner merger
+  Другие заголовки: Judge Pauses Paramount-Warner Bros. Merger | Judge pauses $110B Paramount-Warner Bros. merger
+  Источники: NBC News, Variety, Nerdist, TechCrunch
+  Числа в заголовках: $110
+
+[E08] 2026-07-22 … 2026-07-23 | источников: 28 | публикаций: 28
+  Заголовок: European Union gives its greenlight to Paramount and Warner mega merger with some conditions
+  Другие заголовки: European Union gives OK to Paramount and Warner mega merger with some conditions | European Union gives its greenlight to Paramount and Warner mega merger with some conditions - Las Vegas Sun News | Paramount and Warner merger gets European Union greenlight
+  Источники: krmg.com, smdailyjournal.com, local10.com, abcnews.com, sitkasentinel.com, clickorlando.com, pentictonherald.ca, lethbridgeherald.com
+  Ссылка: https://krmg.com/2026/07/22/european-union-gives-its-greenlight-to-paramount-and-warners-mega-merger-with-some-conditions/
+
+[E43] 2026-07-28 | источников: 3 | публикаций: 4
+  Заголовок: Paramount CEO : Warner merger still on track despite lawsuit from states , including Nevada - Las Vegas Sun News
+  Другие заголовки: Paramount CEO David Ellison says the Warner merger is still on track | Memo Shows Ellison Confident Paramount - WBD Merger Will Proceed | Paramount CEO David Ellison Allegedly Circulates Memo Showing Confidence of WBD Merger
+  Источники: mynewsla.com, lasvegassun.com, recorderonline.com
+  Ссылка: https://lasvegassun.com/news/2026/jul/28/paramount-ceo-warner-merger-still-on-track-despite/
+
+[E11] 2026-07-30 | источников: 12 | публикаций: 12
+  Заголовок: Film producers warn Paramount - Warner merger could restrict access to news archives
+  Источники: b975.com, 1065thebuzz.com, krro.com, wxerfm.com, b93radio.com, wifc.com, y94.com, kelofm.com
+  Ссылка: https://b975.com/2026/07/30/film-producers-warn-paramount-warner-merger-could-restrict-access-to-news-archives/
+
+  … ещё 291 событий этой темы не показаны (есть в JSON-отчёте)
+

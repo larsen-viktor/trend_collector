@@ -1,0 +1,516 @@
+ЗАДАЧА
+Ты помогаешь сделать смысловую выжимку по автоматически собранным публикациям.
+Ниже: паспорт прогноза, блок «достаточность данных», события по темам и (если есть) ручные материалы.
+Публикации об одном событии скрипт склеил автоматически; склейка неидеальна, поэтому один сюжет
+может быть разбит на несколько событий внутри темы или повторяться на разных языках.
+
+ПРАВИЛА (обязательные)
+1. Используй только данные из этого файла. Свои знания о теме не добавляй.
+2. Каждое утверждение сопровождай ссылкой на событие в квадратных скобках, например [E03].
+3. Помечай тип каждого утверждения: ФАКТ, ЗАЯВЛЕНИЕ (укажи, чьё), МНЕНИЕ, ПРОГНОЗ.
+4. Если событие подтверждено только заголовками, пиши «по заголовку» и не додумывай подробности.
+5. Не придумывай числа. Числа найдены скриптом автоматически: сверяй их с заголовком события.
+6. Если источники противоречат друг другу, покажи оба варианта.
+7. Ссылок на статьи в этом файле нет, открывать их не нужно.
+8. Блок «достаточность данных» построен на совпадении слов из паспорта и не доказывает факт: скрипт не
+   отличает «выполнено» от «планируется». Проверь приведённые предложения: если они говорят о планах,
+   ожиданиях или прошлых демонстрациях, а не о выполнении пункта, так и напиши.
+   Пункты со статусом «найдено только в сторонних источниках, не засчитано» не считай подтверждёнными:
+   пиши «косвенные признаки» или «данных нет».
+9. Блок «оценки рынков прогнозов» это мнения участников рынка. Используй их только как ориентир для
+   сравнения, не как свидетельство.
+10. Первоисточники (документы регуляторов, официальные страницы, расписание запусков) важнее пересказов
+    в СМИ. При расхождении покажи оба варианта. Даты в расписании запусков переносятся.
+11. Блок «динамика тем по месяцам» посчитан скриптом по заголовкам. Утверждения о росте или падении
+    темы основывай на нём (ссылайся как [динамика тем]), сравнивай доли, а не только штуки, и не делай
+    вывода при пометке «мало данных». Числа в этом блоке не пересчитывай и не придумывай.
+12. Блок «словарь тем: частые слова» служебный: он нужен для настройки паспорта, не используй его
+    как факты о теме.
+
+ФОРМАТ ОТВЕТА
+1. Хронология по темам: дата, что произошло, метка, ссылка [E..]. Внутри темы объединяй события одного сюжета.
+2. Что данные говорят по главному вопросу: по каждому пункту критерия разрешения написать «подтверждено в данных», «косвенные признаки» или «данных нет».
+3. Противоречия и неясности.
+4. Чего не хватает и какие первоисточники стоит проверить отдельно.
+
+================================================================
+ПАСПОРТ ПРОГНОЗА
+forecast_question: Какие направления фототехники (ИИ и вычислительная фотография, беззеркальные камеры, смартфонная фотография, объективы, плёнка, видео, сенсоры и форматы, цены и рынок) упоминаются в новостях чаще во второй половине периода, чем в первой?
+resolution_criterion: Блок «динамика тем по месяцам» в пакете: сравнение доли публикаций с терминами темы в первой и во второй половине периода. Тема считается растущей, если её доля во второй половине выше, чем в первой, и в сумме набрано не меньше 5 публикаций.
+deadline: 2026-12-31
+geography: мировой рынок фототехники (англоязычные источники)
+subject: photography equipment trends 2026
+verification_source: внешней проверки нет: оценка по подсчёту публикаций в самом отчёте
+evidence_for: Доля публикаций с терминами темы во второй половине периода выше, чем в первой; Рост виден по нескольким независимым источникам, а не по одной новинке
+evidence_against: Рост объясняется одной новинкой или одним событием; Меньше 5 публикаций за период (пометка «мало данных»); Рост виден только в последних месяцах (возможен эффект источников)
+
+================================================================
+ДИНАМИКА ТЕМ ПО МЕСЯЦАМ (подсчёт скриптом по заголовкам публикаций; не по текстам)
+Период: 2026-10-28 … 2026-11-27; половины делятся по дате 2026-11-12.
+Публикация может входить в несколько тем; повторы одного сюжета не склеены, число публикаций не равно числу сюжетов. Доля считается от всех собранных публикаций за ту же половину периода.
+Без даты: 0; вне периода: 0.
+Тема | 2026-10 | 2026-11 | 1-я половина (шт., доля) | 2-я половина (шт., доля) | пометка
+ИИ и вычислительная фотография | 8 | 47 | 14, 6.2% | 41, 11.5% | 
+Беззеркальные и DSLR | 4 | 49 | 22, 9.7% | 31, 8.7% | 
+Смартфонная фотография | 0 | 19 | 8, 3.5% | 11, 3.1% | 
+Объективы | 15 | 70 | 37, 16.4% | 48, 13.4% | 
+Плёнка и ретро | 3 | 27 | 12, 5.3% | 18, 5.0% | 
+Видео и кинокамеры | 1 | 17 | 2, 0.9% | 16, 4.5% | 
+Сенсоры и форматы | 4 | 45 | 19, 8.4% | 30, 8.4% | 
+Цены, пошлины, рынок | 0 | 5 | 2, 0.9% | 3, 0.8% | 
+Анонсы новинок | 2 | 31 | 7, 3.1% | 26, 7.3% | 
+Всего публикаций | 46 | 537 | 226 | 357 |
+Оговорка: данные собраны Google News окнами по датам, GDELT и RSS. RSS отдаёт только свежие записи, поэтому рост в последних месяцах может быть эффектом источников. Для выводов о росте сравнивай доли, а не только штуки, и не делай вывода при пометке «мало данных».
+
+================================================================
+СЛОВАРЬ ТЕМ: ЧАСТЫЕ СЛОВА В СОБЫТИЯХ БЕЗ ТЕМЫ «Прочее» (служебный блок для настройки паспорта; событий без темы: 208; слово считается один раз на событие)
+Слова: cameras (50); best (41); review (17); lenses (13); these (10); just (9); compact (8); photos (8); iphone (7); sensor (6); black (6); photographers (6); firmware (5); really (5); travel (5); photographer (5); under (5); most (5); still (5); design (4); classic (4); four (4); november (4); video (4); lumix (4)
+Пары слов: best cameras (14); these best (4); black friday (4); compact cameras (4); best travel (3); best compact (3); worth buying (3); hammertone finish (2); xiaomi pro (2); firmware update (2); cameras get (2); leaked specs (2); best under (2); micro four (2); four thirds (2)
+
+================================================================
+ЗАПРОСЫ, ПО КОТОРЫМ СОБРАНЫ ДАННЫЕ
+- основной (en): ("mirrorless camera" OR "camera lens" OR "photography gear") | Google News: 161 (новых 161), GDELT: 1 (новых 1)
+- бренды (en): (Canon OR Nikon OR Sony OR Fujifilm OR Panasonic OR Leica OR "OM System") (camera OR lens) | Google News: 347 (новых 303), GDELT: 0 (новых 0)
+- технологии (en): ("computational photography" OR "smartphone camera" OR "film photography" OR "global shutter" OR "AI camera") | Google News: 114 (новых 111), GDELT: 7 (новых 7)
+
+================================================================
+СОБЫТИЯ ИЗ НОВОСТЕЙ (период 30 дн.; показано 80 из 411: до 12 на тему по числу источников и все события из блока достаточности; остальные есть в JSON-отчёте)
+Получение полного текста: failed: 38, gnews_flag_off: 110, ok: 2
+
+=== ТЕМА: ИИ и вычислительная фотография (показано 12 из 46) ===
+
+[E46] 2026-10-29 … 2026-10-30 | источников: 2 | публикаций: 2
+  Заголовок: Caught Littering In Mumbai? This New AI Camera Will Publicly Call You Out
+  Другие заголовки: Mumbai’s litterbugs, beware! AI camera to call you out with a warning | Mumbai news
+  Источники: NDTV Profit, Hindustan Times
+
+[E47] 2026-10-30 | источников: 2 | публикаций: 2
+  Заголовок: BMC installs AI-powered camera to curb garbage dumping in Mumbai
+  Другие заголовки: No More Garbage Dumping? Mumbai BMC Installs AI Camera That Warns Offenders In Mahim
+  Источники: Rediff.com, Oneindia
+
+[E39] 2026-11-12 … 2026-11-13 | источников: 2 | публикаций: 2
+  Заголовок: Samsara launches 360-degree AI camera for warehouse equipment By Investing.com
+  Другие заголовки: Samsara launches first single-mount 360-degree AI camera
+  Источники: Investing.com India, FleetPoint
+
+[E40] 2026-11-12 | источников: 2 | публикаций: 2
+  Заголовок: Flock, AI Camera Concerns Set to Draw Scrutiny From Lawmakers
+  Источники: Bloomberg Law News, Bloomberg Government News
+
+[E34] 2026-11-17 … 2026-11-20 | источников: 2 | публикаций: 2
+  Заголовок: SFMTA Approves AI Camera Citation Program to Deter Bus Stop, Transit Lane Parking
+  Другие заголовки: SFMTA Approves $55 Million AI Camera System to Document Parking, Bus Lane Violations
+  Источники: KQED, SFist
+  Числа в заголовках: $55 Million
+
+[E19] 2026-11-19 | источников: 3 | публикаций: 3
+  Заголовок: Dutch watchdog advises against AI camera glasses because of safety risks
+  Другие заголовки: Netherlands: AP advises against purchasing AI camera glasses | AP advises against purchasing AI camera glasses: serious risks for users and bystanders
+  Источники: US Muslims, DataGuidance, Autoriteit Persoonsgegevens
+
+[E30] 2026-11-23 … 2026-11-24 | источников: 2 | публикаций: 2
+  Заголовок: Dutch privacy authority urges consumers not to buy AI camera glasses
+  Другие заголовки: Dutch Privacy Authority Warns Against AI Camera Glasses After Safety and Privacy Failures
+  Источники: Mezha.net, OECD AI Policy Observatory
+
+[E97] 2026-11-25 | источников: 1 | публикаций: 1
+  Заголовок: Latest shocking images captured by new AI camera trial revealed as 1000s caught
+  Источники: The Sun
+
+[E98] 2026-11-25 | источников: 1 | публикаций: 1
+  Заголовок: XbotGo: The 4K AI Camera That Tracks Your Kid’s Game So You Can Cheer
+  Источники: CNET
+
+[E104] 2026-11-25 | источников: 1 | публикаций: 1
+  Заголовок: Macnica to buy Canadian edge-AI camera maker iENSO, with share transfer set for December
+  Источники: Tokyo Brief
+
+[E25] 2026-11-26 … 2026-11-27 | источников: 2 | публикаций: 2
+  Заголовок: Maersk tests AI camera technology to improve vessel safety
+  Другие заголовки: Maersk pilots AI camera systems on vessels for crew and cargo safety
+  Источники: Port Technology, Food Business Middle East & Africa
+
+[E86] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: How AI-Powered Cameras Are Changing Content Creation: What Developers Should Know
+  Источники: SitePoint
+
+  … ещё 34 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Беззеркальные и DSLR (показано 12 из 34) ===
+
+[E07] 2026-10-31 … 2026-11-06 | источников: 6 | публикаций: 7
+  Заголовок: Is the $1,900 Canon EOS R8 Mark II Worth It Over the Original?
+  Другие заголовки: Hands on: Canon EOS R8 Mark II performs well as beginner full-frame camera | This full-frame Canon was already great value – now it's a STEAL, as you get a versatile lens too | Canon’s Lightweight Full-Frame EOS RP Is Now 30% Off at Amazon
+  Источники: The Inventory, Fstoppers, Techgoondu, Amateur Photographer, Imaging Resource, Digital Camera World
+  Числа в заголовках: $1,900; 30%; 25%; $749; $1,100; $100
+
+[E24] 2026-11-04 … 2026-11-05 | источников: 2 | публикаций: 3
+  Заголовок: Reported Nikon Z70 leak suggests rumored mirrorless camera could have 2x digital teleconverter
+  Другие заголовки: I’m a Nikon expert, but this image is of no camera I’ve ever seen – I’m hoping it’s the rumored Nikon Z70 | Updated Nikon Z70 camera rumored specifications
+  Источники: Digital Camera World, Nikon Rumors
+
+[E02] 2026-11-06 … 2026-11-16 | источников: 8 | публикаций: 25
+  Заголовок: Just announced, the world's smallest full-frame mirrorless camera is already flying off the shelves in Japan as demand exceeds expectations
+  Другие заголовки: The best full frame mirrorless cameras in 2026 for photography and video | The best full-frame mirrorless cameras that Canon, Sony, Nikon and Lumix have to offer! | The best full-frame cameras to buy in 2026 – top mirrorless cameras, compacts and DSLRs for superior photos and videos
+  Источники: Imaging Resource, Digital Camera World, Amateur Photographer, PetaPixel, What Digital Camera, Y.M.Cinema Magazine, Technobezz, Newsshooter
+  Числа в заголовках: $696.95; $499; $299; 20%; $300; £300; $600; 21%
+
+[E51] 2026-11-11 | источников: 1 | публикаций: 2
+  Заголовок: The 8 Best Mirrorless Cameras of 2026
+  Другие заголовки: The 5 Best Budget Mirrorless Cameras of 2026
+  Источники: RTINGS.com
+
+[E22] 2026-11-17 … 2026-11-25 | источников: 2 | публикаций: 5
+  Заголовок: Best Fujifilm cameras to buy in 2026: retro-styled mirrorless and compact cameras to give you the Fujifilm look
+  Другие заголовки: The best Canon camera in 2026: Canon's top mirrorless, DSLRs and compacts | The best mirrorless cameras in 2026: these are my top choices for photography and video | The best camera phones for photography – these are the top choices in 2026
+  Источники: Amateur Photographer, Digital Camera World
+
+[E50] 2026-11-19 … 2026-11-20 | источников: 1 | публикаций: 2
+  Заголовок: The 5 Best Mirrorless Cameras For Travel of 2026
+  Другие заголовки: The 5 Best Mirrorless Cameras For Beginners of 2026
+  Источники: RTINGS.com
+
+[E35] 2026-11-20 | источников: 2 | публикаций: 2
+  Заголовок: Nikon Z5 II Full-Frame Mirrorless Camera Gets a $250 Black Friday Discount
+  Другие заголовки: Nikon Black Friday: Full-Frame Camera Kits Start at $1,096
+  Источники: Imaging Resource, Y.M.Cinema Magazine
+  Числа в заголовках: $250; $1,096
+
+[E121] 2026-11-24 | источников: 1 | публикаций: 1
+  Заголовок: This excellent mirrorless camera is down to its lowest-ever price on Amazon
+  Источники: Trusted Reviews
+
+[E03] 2026-11-25 … 2026-11-27 | источников: 8 | публикаций: 18
+  Заголовок: Sony’s world-class mirrorless cameras are up to $600 off for Black Friday at Best Buy
+  Другие заголовки: The Best Early Black Friday Photo and Camera Deals Available Now | Nikon Z6 III Drops to $1,996.95 in B&H’s Black Friday Sale, Saving $700 | This Tiny 4K Insta360 Camera Is Now 20% Off for Black Friday
+  Источники: Imaging Resource, Digital Camera World, 9to5Toys, PetaPixel, PCMag, Amateur Photographer, What Digital Camera, Nikon Rumors
+  Числа в заголовках: $600; $1,996.95; $700; 20%; 21%; $1,100; $519; $800
+
+[E99] 2026-11-25 | источников: 1 | публикаций: 1
+  Заголовок: Nikon Positions RED as an Upgrade Path for Mirrorless Shooters
+  Источники: Y.M.Cinema Magazine
+
+[E73] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: One of the best DSLR cameras ever made, the Nikon D850 camera “is now end of life”
+  Источники: Nikon Rumors
+
+[E80] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: End of an era: Has Nikon just killed off its last DSLR flagship once and for all?
+  Источники: Digital Camera World
+
+  … ещё 22 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Смартфонная фотография (показано 6 из 16) ===
+
+[E10] 2026-11-06 … 2026-11-08 | источников: 5 | публикаций: 5
+  Заголовок: Motorola Signature 27 tops DXOMARK’s 2026 smartphone camera rankings with 173 score
+  Другие заголовки: Motorola Signature 27 launched: World’s best camera smartphone features 200MP Telephoto and EVS Action Sensor | Motorola Signature 27 Edges iPhone 18 Pro in DXOMARK Camera Ranking | Motorola Signature 27 Tops iPhone 18 Pro in DXOMARK Camera Test
+  Источники: Indian Television Dot Com, India TV News, AndroidPure, RS Web Solutions, techbuzzireland.com
+
+[E42] 2026-11-10 | источников: 2 | публикаций: 2
+  Заголовок: The 4 Best Cheap And Budget Cameras of 2026
+  Другие заголовки: Best budget camera phones in 2026: the best cheap phones for photography
+  Источники: RTINGS.com, Amateur Photographer
+
+[E185] 2026-11-19 | источников: 1 | публикаций: 1
+  Заголовок: A smartphone camera could help doctors identify diabetic foot ulcers that won’t heal
+  Источники: Digital Trends
+
+[E158] 2026-11-20 | источников: 1 | публикаций: 1
+  Заголовок: DIVEVOLK Black Friday Deals Bring Up to 27% Off Underwater Smartphone Photography Gear
+  Источники: markets.businessinsider.com
+  Числа в заголовках: 27%
+
+[E32] 2026-11-24 | источников: 2 | публикаций: 2
+  Заголовок: This is what happens when a smartphone camera is dripping with style
+  Источники: digitaltrends.com, Digital Trends
+  Полный текст получен: digitaltrends.com (7648 знаков)
+  Ссылка: https://www.digitaltrends.com/phones/what-happens-when-a-smartphone-camera-just-oozes-style/
+
+[E92] 2026-11-25 | источников: 1 | публикаций: 1
+  Заголовок: Senior Minister Lee Hsien Loong and his trusty smartphone camera travel Uzbekistan
+  Источники: The Straits Times
+
+  … ещё 10 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Объективы (показано 12 из 54) ===
+
+[E08] 2026-10-29 | источников: 5 | публикаций: 6
+  Заголовок: Nikon releases the NIKKOR Z 120-300mm f/2.8 TC VR S, the world’s first constant f/2.8 telephoto zoom lens with a built-in 1.4× teleconverter, designed for sports photographers | News
+  Другие заголовки: Nikon Nikkor Z 120-300mm f/2.8 TC VR S lens product tour, first impression videos | Nikon Nikkor Z 120-300mm f/2.8 TC VR S lens sample photos | Nikon launches 120-300mm f/2.8 lens with teleconverter
+  Источники: Nikon Rumors, Nikon, ChannelLife Australia, PR Newswire, Absolute Geeks
+
+[E06] 2026-11-04 … 2026-11-09 | источников: 6 | публикаций: 9
+  Заголовок: Canon Rolls Out New Cinema EOS Lens and Videographer Kits for C50 and C80 Cameras
+  Другие заголовки: Canon Releases Firmware Update for Cinema EOS Cameras, Launches Camera Control Center | Canon EOS C400, EOS C80 and EOS C50 Firmware Update Announced - Expanding Cinema EOS Capabilities | Canon Announces Cinema EOS Lens Kits and EOS C50 Videographer Kit
+  Источники: Sports Video Group, CineD, Y.M.Cinema Magazine, No Film School, The ASC, The Inventory
+
+[E11] 2026-11-04 … 2026-11-12 | источников: 4 | публикаций: 8
+  Заголовок: Best Fujifilm X-mount lenses: get the most from your Fujifilm camera
+  Другие заголовки: Best Fujifilm Lenses in 2026 — My Picks After Years Shooting Fuji | Best Fujifilm Cameras and Lenses for Travel Photography in 2026 | Best Lenses for the Fujifilm X-T5 in 2026 (Simple 1- 2- and 3-Lens Setups)
+  Источники: The Cotswold Photographer, Canon Rumors, Amateur Photographer, Digital Camera World
+  Числа в заголовках: £1000
+
+[E14] 2026-11-05 … 2026-11-06 | источников: 4 | публикаций: 4
+  Заголовок: 3 Reasons To Use A Tilt Shift Lens Featuring The Laowa 24mm f/2 Zero-D Tilt-Shift
+  Другие заголовки: Venus Optics doesn’t do ‘ordinary’, and it’s latest Laowa 24mm f/2 Zero-D Tilt-Shift camera lens is anything but… | The Laowa 24mm f/2 Zero-D Tilt-Shift Is the Fastest Tilt-Shift Lens Ever | Venus Optics Laowa 24mm f/2 Zero-D tilt-shift lens for Nikon Z-mount officially announced
+  Источники: Fstoppers, Digital Camera World, PetaPixel, Nikon Rumors
+
+[E20] 2026-11-09 … 2026-11-10 | источников: 3 | публикаций: 3
+  Заголовок: Artizlab Revives a Leica Classic for Just $400
+  Другие заголовки: Artizlab Recreates a Leica Classic 50mm Lens for Just $399 | Artizlab Prices a Classic-M 50mm f/1.4 at $399, Far Below Used Leica
+  Источники: PetaPixel, Imaging Resource, freeyork
+  Числа в заголовках: $400; $399
+
+[E09] 2026-11-12 … 2026-11-16 | источников: 5 | публикаций: 5
+  Заголовок: Vistilen Announces Full-Frame EFR 35mm f/1.8 Pro for RF mount
+  Другие заголовки: New Voigtlander NOKTON 35mm f/1.2 Aspherical full-frame lens for Nikon Z-mount announced today | Cosina Announces Voigtländer Nokton 35mm f/1.2 Aspherical for Sony E and Nikon Z | Redesigned Voigtländer Nokton 35mm f/1.2 Coming Soon to Sony and Nikon Cameras
+  Источники: Canon Rumors, Nikon Rumors, Imaging Resource, PetaPixel, DIY Photography
+
+[E05] 2026-11-14 … 2026-11-23 | источников: 7 | публикаций: 15
+  Заголовок: Tamron 35-150mm f/2-2.8 Lens Drops to $1,499 at B&H Photo for Black Friday
+  Другие заголовки: Sony 70-350mm G OSS Lens Drops to $898 in Early Black Friday Sale | Lightweight Sony 16-25mm f/2.8 G Lens Is Now Under $1,200 For Black Friday | Tamron 50-400mm Lens Drops to $1,199 in Early Black Friday Sale
+  Источники: Imaging Resource, No Film School, Nikon Rumors, Y.M.Cinema Magazine, Technobezz, Tom's Guide, PC Guide
+  Числа в заголовках: $1,499; $898; $1,200; $1,199; $2000; $700; $2,399; $899
+
+[E18] 2026-11-17 … 2026-11-20 | источников: 3 | публикаций: 3
+  Заголовок: Leica’s new ZM 11 watch has a dual-layered green dial and a strap inspired by a camera’s lens release
+  Другие заголовки: Leica’s Latest Watch Boasts a Stunning Photography-Inspired Dial
+  Источники: T3, Yahoo, Gear Patrol
+
+[E37] 2026-11-18 … 2026-11-19 | источников: 2 | публикаций: 2
+  Заголовок: Customers Are Demanding Refunds After Complaining About The New iPhone 18 Pro Camera Lens Having 'Pinkish' Halos Around The Rear Camera That Won't Wipe Off
+  Источники: Yahoo Tech, SheFinds
+
+[E29] 2026-11-23 … 2026-11-24 | источников: 2 | публикаций: 2
+  Заголовок: Canon EOS R8 Mark II Challenges Sony A7 V in Japan’s Camera Sales Charts
+  Другие заголовки: Canon EOS C300 Mark III Digital Cinema Camera Body (EF Lens Mount) on sale for $2,999 USD
+  Источники: Imaging Resource, Newsshooter
+  Числа в заголовках: $2,999
+
+[E17] 2026-11-24 … 2026-11-25 | источников: 3 | публикаций: 3
+  Заголовок: TTartisan announced a new AF 12mm f/2.8 full-frame autofocus ultra-wide angle lens for Nikon Z-mount
+  Другие заголовки: TTArtisan’s AF 12mm f/2.8 Is a $489 Ultra-Wide Prime for Full-Frame Cameras | TTArtisan’s 12mm F2.8 Autofocus Lens Lands at $489 for Sony E and Nikon Z
+  Источники: Nikon Rumors, PetaPixel, freeyork
+  Числа в заголовках: $489
+
+[E12] 2026-11-25 … 2026-11-26 | источников: 4 | публикаций: 4
+  Заголовок: Brightin Star Ships a $1,099 35mm f/1.7 APO Leica M Lens With 307-Degree Focus Throw
+  Другие заголовки: Brightin Star’s Gorgeous New 35mm f/1.7 APO Lens for Leica M Has Arrived | Brightin Star takes on premium Leica optics with its new 35mm f/1.7 lens | Brightin Star’s New APO 35mm F/1.7 M-Mount Lens is Fabulous! But What’s APO?
+  Источники: freeyork, PetaPixel, What Digital Camera, Fstoppers
+  Числа в заголовках: $1,099
+
+  … ещё 42 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Плёнка и ретро (показано 5 из 17) ===
+
+[E44] 2026-11-02 … 2026-11-04 | источников: 2 | публикаций: 2
+  Заголовок: The waiting is the best thing about film photography – it's the analog antidote to a world full of instant gratification
+  Другие заголовки: Best Blender Add-On For Analog Photography Look
+  Источники: Digital Camera World, 80 Level
+
+[E183] 2026-11-19 | источников: 1 | публикаций: 1
+  Заголовок: Save on the Brightin Star 50mm f/2 Tri-Sight and 35mm f/1.4 for Black Friday
+  Источники: Canon Rumors
+
+[E149] 2026-11-20 | источников: 1 | публикаций: 1
+  Заголовок: Film Photography: Fashionably Obsolete
+  Источники: The Cornell Daily Sun
+
+[E26] 2026-11-24 … 2026-11-26 | источников: 2 | публикаций: 2
+  Заголовок: Fujifilm Instax Mini Evo II review: this updated hybrid instant camera is heaps of fun
+  Другие заголовки: Fujifilm instax mini Evo 2 & instax Square 2 Launched In Malaysia
+  Источники: Amateur Photographer, Pokde.Net
+
+[E77] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: This highly giftable Polaroid camera has been reduced US$64 / £49 for Black Friday… and the really cool thing is it’s made out of Lego!
+  Источники: Digital Camera World
+  Числа в заголовках: $64; £49
+
+  … ещё 12 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Видео и кинокамеры (показано 5 из 7) ===
+
+[E01] 2026-11-17 … 2026-11-19 | источников: 10 | публикаций: 12
+  Заголовок: Panasonic LUMIX AU-SHX1 Announced - 6K Full-Frame Box Camera, OLPF, Blackmagic RAW Recording to SSD, ARRI LogC3 Pre-installed
+  Другие заголовки: Panasonic Unveils LUMIX SHX1, Its First Compact Cinema Camera | The Lumix SHX1 Box-Style Cinema Camera Is The Spirit of Varicam Reborn | Panasonic Goes 6K Open Gate With Its New LUMIX SHX1 Full-Frame Box Cinema Camera
+  Источники: CineD, Fstoppers, Panasonic, PetaPixel, No Film School, The Gadgeteer, Red Shark News, Yahoo Finance
+
+[E175] 2026-11-19 | источников: 1 | публикаций: 1
+  Заголовок: The best video cameras: finest choices for filmmakers and videographers
+  Источники: TechRadar
+
+[E16] 2026-11-23 … 2026-11-25 | источников: 3 | публикаций: 3
+  Заголовок: Panasonic Announces AU-SHX1 Compact Cinema Camera for Broadcast and Live Production
+  Другие заголовки: Panasonic Launches First Compact LUMIX Cinema Camera | Panasonic Launches AU-SHX1 Compact Cinema Camera
+  Источники: Sports Video Group, TVTechnology, rAVe [PUBS]
+
+[E28] 2026-11-23 … 2026-11-24 | источников: 2 | публикаций: 2
+  Заголовок: FUJIFILM GFX ETERNA 55 Cinema Camera (Body Only Version) now available for $9,999 USD
+  Другие заголовки: Fujifilm Brings a New Entry Point for Large Format With This GFX ETERNA 55 Body-Only Version
+  Источники: Newsshooter, No Film School
+  Числа в заголовках: $9,999
+
+[E106] 2026-11-25 | источников: 1 | публикаций: 1
+  Заголовок: Best Camera for Photography and Video: A Practical Guide to Picking a Hybrid Camera in 2026
+  Источники: Smartprix
+
+  … ещё 2 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Сенсоры и форматы (показано 9 из 13) ===
+
+[E52] 2026-11-08 | источников: 1 | публикаций: 2
+  Заголовок: Nikon Z6III Review: The Full Frame Camera That Just Works
+  Другие заголовки: Nikon Z6III vs Fujifilm X-T5: Full Frame, Little to Gain?
+  Источники: The Cotswold Photographer
+
+[E169] 2026-11-19 | источников: 1 | публикаций: 1
+  Заголовок: Who says full-frame is expensive? Get the Canon EOS RP for $699 with a free accessory bundle
+  Источники: Digital Camera World
+  Числа в заголовках: $699
+
+[E156] 2026-11-20 | источников: 1 | публикаций: 1
+  Заголовок: Watch out Nikon, Canon sees your 288MP resolution camera and trumps it with 410MP full frame sensor
+  Источники: Amateur Photographer
+
+[E49] 2026-11-23 … 2026-11-24 | источников: 1 | публикаций: 2
+  Заголовок: Merrillchip 2MP Global Shutter GMSL Robot Camera Module
+  Другие заголовки: Merrillchip 2MP 60fps Global Shutter GMSL2 Camera Module for Robot Vision
+  Источники: openPR.com
+
+[E23] 2026-11-24 … 2026-11-26 | источников: 2 | публикаций: 3
+  Заголовок: Vadzo Imaging Launches Armor-234MGS-GMSL2: Onsemi AR0234 2.3MP Monochrome GMSL2 Camera Featuring Global Shutter Capture for Embedded Imaging Platforms
+  Другие заголовки: AR0234 Global Shutter FPD-Link III Camera | Vadzo | Vadzo Imaging Launches Armor-234MGS-FPD3 2MP Monochrome FPD-Link III Camera
+  Источники: ACCESS Newswire, Newswire
+
+[E115] 2026-11-24 | источников: 1 | публикаций: 1
+  Заголовок: The "best full-frame expert camera" broke records in Japan – but this newly released Canon is the real winner
+  Источники: Digital Camera World
+
+[E27] 2026-11-26 | источников: 2 | публикаций: 2
+  Заголовок: A Full-Frame Camera for Car Photos Is $999 Right Now, and Nikon’s Z8 Is $1,100 Off
+  Источники: MotorBiscuit, Yahoo Tech
+  Числа в заголовках: $999; $1,100
+
+[E75] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: Canon’s 2027 APS-C Lineup Shuffle: EOS R7 and R10 Successors Moving Upmarket
+  Источники: Canon Rumors
+
+[E76] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: Leak: Leica's next full-frame compact camera launches next week, but will be even more expensive
+  Источники: Notebookcheck
+
+  … ещё 4 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Цены, пошлины, рынок (показано 1 из 4) ===
+
+[E89] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: More discontinued Nikon products: D6, Z5, 500mm f/5.6E, 105mm f/1.4E and more
+  Источники: Nikon Rumors
+
+  … ещё 3 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Анонсы новинок (показано 6 из 12) ===
+
+[E146] 2026-11-21 | источников: 1 | публикаций: 1
+  Заголовок: New camera that caught 19,000 drivers in two weeks arrives on major UK motorway
+  Источники: Daily Star
+
+[E133] 2026-11-23 | источников: 1 | публикаций: 1
+  Заголовок: Leica Camera Announces Exclusive Holiday Promotions and Special Savings
+  Источники: StreetInsider
+
+[E117] 2026-11-24 | источников: 1 | публикаций: 1
+  Заголовок: Fujifilm Announces New Pricing on its IMAX-Certified Flagship
+  Источники: Y.M.Cinema Magazine
+
+[E15] 2026-11-26 … 2026-11-27 | источников: 3 | публикаций: 3
+  Заголовок: Leica Introduces Two New Camera Bags Made by Billingham
+  Другие заголовки: Leica and Billingham have teamed up to make two gorgeous camera bags – and I want one! | Leica M/Q and SL Billingham bags price, specifications and availability announced
+  Источники: PetaPixel, Digital Camera World, Camera Jabber
+
+[E68] 2026-11-26 | источников: 1 | публикаций: 1
+  Заголовок: Insta360 Ace Pro 3 vs Ace Pro 2: Full Comparison and Biggest Upgrades
+  Источники: NEW CAMERA
+
+[E60] 2026-11-27 | источников: 1 | публикаций: 1
+  Заголовок: Upcoming Sony Cameras 2027
+  Источники: NEW CAMERA
+
+  … ещё 6 событий этой темы не показаны (есть в JSON-отчёте)
+
+
+=== ТЕМА: Прочее (показано 12 из 208) ===
+
+[E56] 2026-10-30 | источников: 1 | публикаций: 2
+  Заголовок: These are the best Sony cameras to buy in 2026 for photography and video creators
+  Другие заголовки: These are the best Canon RF mount lenses I’d recommend for photography and video in 2026
+  Источники: Amateur Photographer
+
+[E55] 2026-11-03 … 2026-11-04 | источников: 1 | публикаций: 2
+  Заголовок: These are best backpacks to carry all your camera gear in comfort!
+  Другие заголовки: Best camera straps in 2026: carry your camera in comfort and with confidence
+  Источники: Digital Camera World
+
+[E48] 2026-11-07 | источников: 1 | публикаций: 4
+  Заголовок: Fujifilm XF 16-55mm f/2.8 II vs XF 23mm f/1.4 WR: Do You Really Need the Prime?
+  Другие заголовки: Fujifilm XF 56mm f/1.2 WR vs XF 16-55mm f/2.8 II: Do You Really Need the Prime? | Fujifilm XF 33mm f/1.4 WR vs XF 16-55mm f/2.8 II: Do You Really Need the Prime? | Fujifilm XF 16-55mm f/2.8 II vs XF 18mm f/1.4 WR: Do You Really Need the Prime?
+  Источники: The Cotswold Photographer
+
+[E53] 2026-11-07 | источников: 1 | публикаций: 2
+  Заголовок: Fujifilm 16–55mm f/2.8 II Review: A Bag of Primes… or Just Hype?
+  Другие заголовки: Fujifilm 18–55mm f/2.8–4 Review: What a Reluctant Prime Shooter Learned in the Scottish Highlands
+  Источники: The Cotswold Photographer
+
+[E21] 2026-11-08 … 2026-11-09 | источников: 3 | публикаций: 3
+  Заголовок: Director Mode Lets One iPhone Control Canon and Sony Cameras Simultaneously for $29.99
+  Другие заголовки: Director Mode App Released for iPhone and iPad – Four-Camera Monitoring, REC ALL, and USB-C Control for Canon and Sony | New iPhone and iPad App Lets Filmmakers Control Up to Four Canon and Sony Cameras At Once
+  Источники: Tech Times, CineD, PetaPixel
+  Числа в заголовках: $29.99
+
+[E41] 2026-11-11 | источников: 2 | публикаций: 2
+  Заголовок: Leica Celebrates The History of Noctilux Lenses With a New Book
+  Другие заголовки: Leica Is Celebrating 60 Years of Noctilux With a 240-Page Book
+  Источники: The Phoblographer, PetaPixel
+
+[E13] 2026-11-12 … 2026-11-15 | источников: 4 | публикаций: 4
+  Заголовок: Leica Brings Classic Hammertone Design to M-A and M11-P
+  Другие заголовки: Leica Is Giving the M-A and M11-P Hammertone Special Edition Variants | New: Leica M-A Hammertone and Leica M11-P Hammertone | Leica Revives Its Rare Hammertone Finish for the M-A and M11-P Cameras
+  Источники: The Phoblographer, PetaPixel, Yahoo Finance, Hypebeast
+
+[E36] 2026-11-16 … 2026-11-19 | источников: 2 | публикаций: 2
+  Заголовок: Nikon ZR firmware Version 2.00 Download Date Announced
+  Другие заголовки: Nikon ZR Firmware 2.0 Will Be Available To Download November 23rd
+  Источники: Newsshooter, Fstoppers
+
+[E04] 2026-11-17 … 2026-11-19 | источников: 8 | публикаций: 8
+  Заголовок: Hon Hai to buy Sony's car camera module unit for $44.1M
+  Другие заголовки: Foxconn plans to acquire Sony Semiconductor Solutions' automotive camera module business | Foxconn bags Sony automotive camera business | Foxconn to buy Sony’s automotive camera module business
+  Источники: Dealroom, Reuters, Mobile World Live, Automotive World, I-Connect007, Evertiq, Photonics Spectra, Yahoo Finance
+  Числа в заголовках: $44.1M
+
+[E33] 2026-11-18 … 2026-11-21 | источников: 2 | публикаций: 2
+  Заголовок: Fujifilm Will Host an X Summit in Paris on December 2
+  Другие заголовки: Fujifilm is (probably) launching a camera at X Summit in December. Here are 5 guesses as to what it could be
+  Источники: PetaPixel, Digital Camera World
+
+[E31] 2026-11-24 | источников: 2 | публикаций: 2
+  Заголовок: Leak suggests the iPhone 18e will have a revamped rear camera design
+  Источники: mashable.com, Mashable SEA
+  Ссылка: https://mashable.com/tech/iphone-18e-leaks-rear-camera-plateau-redesign
+
+[E57] 2026-11-27 | источников: 1 | публикаций: 1
+  Заголовок: Sony FX5 Review – Finally, a Compact Camera Worthy of the Cinema Line Name
+  Источники: CineD
+
+  … ещё 196 событий этой темы не показаны (есть в JSON-отчёте)
+

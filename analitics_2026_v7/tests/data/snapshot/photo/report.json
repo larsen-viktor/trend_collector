@@ -1,0 +1,2460 @@
+{
+  "version": "20.0",
+  "schema_version": "1.0",
+  "run_id": "20261128T120000Z_9d2c180e",
+  "passport": {
+    "forecast_question": "Какие направления фототехники (ИИ и вычислительная фотография, беззеркальные камеры, смартфонная фотография, объективы, плёнка, видео, сенсоры и форматы, цены и рынок) упоминаются в новостях чаще во второй половине периода, чем в первой?",
+    "resolution_criterion": "Блок «динамика тем по месяцам» в пакете: сравнение доли публикаций с терминами темы в первой и во второй половине периода. Тема считается растущей, если её доля во второй половине выше, чем в первой, и в сумме набрано не меньше 5 публикаций.",
+    "deadline": "2026-12-31",
+    "geography": "мировой рынок фототехники (англоязычные источники)",
+    "subject": "photography equipment trends 2026",
+    "verification_source": "внешней проверки нет: оценка по подсчёту публикаций в самом отчёте",
+    "search_query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")",
+    "search_queries": [
+      {
+        "label": "основной",
+        "lang": "en",
+        "query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")"
+      },
+      {
+        "label": "бренды",
+        "lang": "en",
+        "query": "(Canon OR Nikon OR Sony OR Fujifilm OR Panasonic OR Leica OR \"OM System\") (camera OR lens)"
+      },
+      {
+        "label": "технологии",
+        "lang": "en",
+        "query": "(\"computational photography\" OR \"smartphone camera\" OR \"film photography\" OR \"global shutter\" OR \"AI camera\")"
+      }
+    ],
+    "entities": [
+      "Canon",
+      "Nikon",
+      "Sony",
+      "Fujifilm",
+      "Panasonic",
+      "OM System",
+      "Leica",
+      "Sigma",
+      "Hasselblad"
+    ],
+    "aliases": [
+      "photography equipment",
+      "camera gear",
+      "imaging"
+    ],
+    "exclude_terms": [
+      "security camera",
+      "surveillance camera",
+      "cctv",
+      "doorbell",
+      "dash cam",
+      "dashcam",
+      "webcam",
+      "spy camera",
+      "body camera",
+      "bodycam",
+      "trail camera",
+      "contact lens",
+      "google lens"
+    ],
+    "must_have": [
+      "camera",
+      "lens",
+      "photograph",
+      "mirrorless",
+      "dslr",
+      "leica",
+      "fujifilm",
+      "nikon",
+      "canon",
+      "om system"
+    ],
+    "themes": {
+      "ИИ и вычислительная фотография": [
+        "computational photography",
+        "artificial intelligence",
+        "generative ai",
+        "ai-powered",
+        "ai-driven",
+        "ai camera",
+        "ai photo",
+        "ai image"
+      ],
+      "Беззеркальные и DSLR": [
+        "mirrorless",
+        "dslr"
+      ],
+      "Смартфонная фотография": [
+        "smartphone camera",
+        "phone camera",
+        "iphone camera",
+        "pixel camera",
+        "camera phone",
+        "smartphone photography",
+        "periscope"
+      ],
+      "Объективы": [
+        "lens"
+      ],
+      "Плёнка и ретро": [
+        "film camera",
+        "film photography",
+        "analog photography",
+        "35mm",
+        "instant camera",
+        "polaroid",
+        "instax"
+      ],
+      "Видео и кинокамеры": [
+        "video camera",
+        "cinema camera",
+        "vlog",
+        "hybrid camera",
+        "video recording"
+      ],
+      "Сенсоры и форматы": [
+        "image sensor",
+        "global shutter",
+        "stacked",
+        "medium format",
+        "full-frame",
+        "full frame",
+        "aps-c"
+      ],
+      "Цены, пошлины, рынок": [
+        "tariff",
+        "price increase",
+        "price hike",
+        "raises price",
+        "shipments",
+        "market share",
+        "discontinue",
+        "sales"
+      ],
+      "Анонсы новинок": [
+        "announces",
+        "unveils",
+        "launches",
+        "new camera"
+      ]
+    },
+    "required_data": [],
+    "rss_feeds": [],
+    "official_pages": [],
+    "federal_register_queries": [],
+    "launch_library": null,
+    "prediction_markets": [],
+    "site_searches": [],
+    "evidence_for": [
+      "Доля публикаций с терминами темы во второй половине периода выше, чем в первой",
+      "Рост виден по нескольким независимым источникам, а не по одной новинке"
+    ],
+    "evidence_against": [
+      "Рост объясняется одной новинкой или одним событием",
+      "Меньше 5 публикаций за период (пометка «мало данных»)",
+      "Рост виден только в последних месяцах (возможен эффект источников)"
+    ],
+    "historical_reference_group": "",
+    "collection_days": 325,
+    "languages": [],
+    "bing_news": false,
+    "desired_data": [],
+    "trusted_domains": [],
+    "research_directions": {
+      "main": [],
+      "additional": [],
+      "background": []
+    },
+    "passport_version": "1.0",
+    "created_at": "2026-11-28T12:00:00+00:00",
+    "passport_id": "photography_equipment_trends_2026_20261128_120000",
+    "passport_file": "<TMP>\\passports\\passport_photography_equipment_trends_2026_20261128_120000.json"
+  },
+  "source_registry": {
+    "gdelt": {
+      "kind": "publication_and_timeseries",
+      "enabled_by_default": true
+    },
+    "google_news": {
+      "kind": "publication",
+      "enabled_by_default": true
+    },
+    "wikipedia": {
+      "kind": "timeseries",
+      "enabled_by_default": false
+    }
+  },
+  "normalized_records": [
+    {
+      "record_id": "d817b80f9a5befb9163eb63dc83dccd5e2eb8e04e72ca739d41f01bdcbad2e0f",
+      "source_id": "gdelt",
+      "source_name": "a.example",
+      "record_type": "publication",
+      "title": "Camera sales rise in Q3 for major makers",
+      "text": "",
+      "full_text": "",
+      "url": "https://a.example/1",
+      "domain": "a.example",
+      "published_at": "20261105T100000Z",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "English",
+      "country": "US",
+      "metadata": {
+        "title_normalized": "camera sales rise in q3 for major makers",
+        "description_status": "",
+        "query_label": "основной",
+        "provider_record": {
+          "title": "Camera sales rise in Q3 for major makers",
+          "title_norm": "camera sales rise in q3 for major makers",
+          "url": "https://a.example/1",
+          "domain": "a.example",
+          "seen": "20261105T100000Z",
+          "language": "English",
+          "country": "US",
+          "source": "GDELT",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "642b50b6ad22036fa6712cc1ed827e0504e1596106c92b59afa7cd33c14abbc9",
+      "source_id": "gdelt",
+      "source_name": "b.example",
+      "record_type": "publication",
+      "title": "Lens prices fall after weak demand",
+      "text": "",
+      "full_text": "",
+      "url": "https://b.example/2",
+      "domain": "b.example",
+      "published_at": "20261106T100000Z",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "English",
+      "country": "UK",
+      "metadata": {
+        "title_normalized": "lens prices fall after weak demand",
+        "description_status": "",
+        "query_label": "основной",
+        "provider_record": {
+          "title": "Lens prices fall after weak demand",
+          "title_norm": "lens prices fall after weak demand",
+          "url": "https://b.example/2",
+          "domain": "b.example",
+          "seen": "20261106T100000Z",
+          "language": "English",
+          "country": "UK",
+          "source": "GDELT",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "e99ac89947e765b8d6d369dd62882c4c546ae614d1726437de571625b3c633a9",
+      "source_id": "gdelt",
+      "source_name": "c.example",
+      "record_type": "publication",
+      "title": "Football lottery news about a camera",
+      "text": "",
+      "full_text": "",
+      "url": "https://c.example/3",
+      "domain": "c.example",
+      "published_at": "20261107T100000Z",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "football lottery news about a camera",
+        "description_status": "",
+        "query_label": "основной",
+        "provider_record": {
+          "title": "Football lottery news about a camera",
+          "title_norm": "football lottery news about a camera",
+          "url": "https://c.example/3",
+          "domain": "c.example",
+          "seen": "20261107T100000Z",
+          "language": "",
+          "country": "",
+          "source": "GDELT",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "f779a7339c665b87121aed7ba35bdbef00a999d8e7b98f027e9e24a68144b775",
+      "source_id": "gdelt",
+      "source_name": "f.example",
+      "record_type": "publication",
+      "title": "Camera sales rise in Q3 for major makers",
+      "text": "",
+      "full_text": "",
+      "url": "https://f.example/6",
+      "domain": "f.example",
+      "published_at": "20261105T110000Z",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "camera sales rise in q3 for major makers",
+        "description_status": "",
+        "query_label": "основной",
+        "provider_record": {
+          "title": "Camera sales rise in Q3 for major makers",
+          "title_norm": "camera sales rise in q3 for major makers",
+          "url": "https://f.example/6",
+          "domain": "f.example",
+          "seen": "20261105T110000Z",
+          "language": "",
+          "country": "",
+          "source": "GDELT",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "57f9b73d22789f25b474e334c0f69de06f5c45eacab032df212707d9fffec5e0",
+      "source_id": "gdelt",
+      "source_name": "g.example",
+      "record_type": "publication",
+      "title": "Mirrorless camera market grows to $33M",
+      "text": "",
+      "full_text": "",
+      "url": "https://g.example/dead/7",
+      "domain": "g.example",
+      "published_at": "20261109T100000Z",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "mirrorless camera market grows to 33m",
+        "description_status": "",
+        "query_label": "основной",
+        "provider_record": {
+          "title": "Mirrorless camera market grows to $33M",
+          "title_norm": "mirrorless camera market grows to 33m",
+          "url": "https://g.example/dead/7",
+          "domain": "g.example",
+          "seen": "20261109T100000Z",
+          "language": "",
+          "country": "",
+          "source": "GDELT",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "824f3614eddfbceac5687ae739b07f843b12a0e8085d12553e9baa1f66bb3b06",
+      "source_id": "google_news",
+      "source_name": "Reuters",
+      "record_type": "publication",
+      "title": "Camera sales rise - Reuters",
+      "text": "Camera sales rise Reuters",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMiAAA?oc=5",
+      "domain": "news.google.com",
+      "published_at": "20261117080000",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "camera sales rise",
+        "description_status": "TITLE_DUPLICATE",
+        "query_label": "основной",
+        "provider_record": {
+          "id": "824f3614eddfbceac5687ae739b07f843b12a0e8085d12553e9baa1f66bb3b06",
+          "title": "Camera sales rise - Reuters",
+          "title_norm": "camera sales rise",
+          "link": "https://news.google.com/rss/articles/CBMiAAA?oc=5",
+          "clean_link": "https://news.google.com/rss/articles/CBMiAAA?oc=5",
+          "source": "Reuters",
+          "published": "20261117080000",
+          "description": "Camera sales rise Reuters",
+          "description_status": "TITLE_DUPLICATE",
+          "window_start": "2026-10-30",
+          "window_end_exclusive": "2026-11-06",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "e9310e50da91ef9af6049cd86c0dbbcbcccc83aee74b825d83ec85b91a83e46f",
+      "source_id": "google_news",
+      "source_name": "X",
+      "record_type": "publication",
+      "title": "Football camera gossip lottery - X",
+      "text": "football",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMiCCC?oc=5",
+      "domain": "news.google.com",
+      "published_at": "20261116090000",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "football camera gossip lottery",
+        "description_status": "ADDITIONAL_TEXT",
+        "query_label": "основной",
+        "provider_record": {
+          "id": "e9310e50da91ef9af6049cd86c0dbbcbcccc83aee74b825d83ec85b91a83e46f",
+          "title": "Football camera gossip lottery - X",
+          "title_norm": "football camera gossip lottery",
+          "link": "https://news.google.com/rss/articles/CBMiCCC?oc=5",
+          "clean_link": "https://news.google.com/rss/articles/CBMiCCC?oc=5",
+          "source": "X",
+          "published": "20261116090000",
+          "description": "football",
+          "description_status": "ADDITIONAL_TEXT",
+          "window_start": "2026-10-30",
+          "window_end_exclusive": "2026-11-06",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "b64799398c15332a1e589f4f13539a5bfadd567279713c642d3c09eb4085de65",
+      "source_id": "google_news",
+      "source_name": "BBC",
+      "record_type": "publication",
+      "title": "Lens makers cut prices - BBC",
+      "text": "Lens makers cut prices after weak demand in the camera market.",
+      "full_text": "",
+      "url": "https://news.google.com/rss/articles/CBMiBBB?oc=5",
+      "domain": "news.google.com",
+      "published_at": "20261116080000",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "lens makers cut prices",
+        "description_status": "ADDITIONAL_TEXT",
+        "query_label": "основной",
+        "provider_record": {
+          "id": "b64799398c15332a1e589f4f13539a5bfadd567279713c642d3c09eb4085de65",
+          "title": "Lens makers cut prices - BBC",
+          "title_norm": "lens makers cut prices",
+          "link": "https://news.google.com/rss/articles/CBMiBBB?oc=5",
+          "clean_link": "https://news.google.com/rss/articles/CBMiBBB?oc=5",
+          "source": "BBC",
+          "published": "20261116080000",
+          "description": "Lens makers cut prices after weak demand in the camera market.",
+          "description_status": "ADDITIONAL_TEXT",
+          "window_start": "2026-10-30",
+          "window_end_exclusive": "2026-11-06",
+          "query_label": "основной"
+        }
+      }
+    },
+    {
+      "record_id": "83fa4376ae6720904a693ee076d044fb3e8e27d4b38bdb7bf6d7acde84212d8b",
+      "source_id": "bing",
+      "source_name": "two.example",
+      "record_type": "publication",
+      "title": "Camera prices rise in Asia",
+      "text": "10% up.",
+      "full_text": "",
+      "url": "https://www.two.example/p",
+      "domain": "two.example",
+      "published_at": "20261116080000",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "camera prices rise in asia",
+        "description_status": "",
+        "query_label": "",
+        "provider_record": {
+          "id": "83fa4376ae6720904a693ee076d044fb3e8e27d4b38bdb7bf6d7acde84212d8b",
+          "title": "Camera prices rise in Asia",
+          "title_norm": "camera prices rise in asia",
+          "link": "https://www.two.example/p",
+          "clean_link": "https://two.example/p",
+          "source": "two.example",
+          "published": "20261116080000",
+          "description": "10% up.",
+          "full_text": "",
+          "source_id": "bing"
+        }
+      }
+    },
+    {
+      "record_id": "83fa4376ae6720904a693ee076d044fb3e8e27d4b38bdb7bf6d7acde84212d8b",
+      "source_id": "bing",
+      "source_name": "two.example",
+      "record_type": "publication",
+      "title": "Camera prices rise in Asia",
+      "text": "10% up.",
+      "full_text": "",
+      "url": "https://www.two.example/p",
+      "domain": "two.example",
+      "published_at": "20261116080000",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "camera prices rise in asia",
+        "description_status": "",
+        "query_label": "",
+        "provider_record": {
+          "id": "83fa4376ae6720904a693ee076d044fb3e8e27d4b38bdb7bf6d7acde84212d8b",
+          "title": "Camera prices rise in Asia",
+          "title_norm": "camera prices rise in asia",
+          "link": "https://www.two.example/p",
+          "clean_link": "https://two.example/p",
+          "source": "two.example",
+          "published": "20261116080000",
+          "description": "10% up.",
+          "full_text": "",
+          "source_id": "bing"
+        }
+      }
+    },
+    {
+      "record_id": "83fa4376ae6720904a693ee076d044fb3e8e27d4b38bdb7bf6d7acde84212d8b",
+      "source_id": "bing",
+      "source_name": "two.example",
+      "record_type": "publication",
+      "title": "Camera prices rise in Asia",
+      "text": "10% up.",
+      "full_text": "",
+      "url": "https://www.two.example/p",
+      "domain": "two.example",
+      "published_at": "20261116080000",
+      "collected_at": "2026-11-28T12:00:00+00:00",
+      "language": "",
+      "country": "",
+      "metadata": {
+        "title_normalized": "camera prices rise in asia",
+        "description_status": "",
+        "query_label": "",
+        "provider_record": {
+          "id": "83fa4376ae6720904a693ee076d044fb3e8e27d4b38bdb7bf6d7acde84212d8b",
+          "title": "Camera prices rise in Asia",
+          "title_norm": "camera prices rise in asia",
+          "link": "https://www.two.example/p",
+          "clean_link": "https://two.example/p",
+          "source": "two.example",
+          "published": "20261116080000",
+          "description": "10% up.",
+          "full_text": "",
+          "source_id": "bing"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "date_first": "2026-11-05",
+      "date_last": "2026-11-05",
+      "title": "Camera sales rise in Q3 for major makers",
+      "records_count": 2,
+      "sources_count": 2,
+      "sources": [
+        "a.example",
+        "f.example"
+      ],
+      "numbers_in_titles": [],
+      "numbers_detail": [],
+      "other_titles": [],
+      "theme": "Цены, пошлины, рынок",
+      "refs": [
+        {
+          "source": "a.example",
+          "day": "2026-11-05",
+          "title": "Camera sales rise in Q3 for major makers",
+          "url": "https://a.example/1",
+          "record_id": "d817b80f9a5befb9163eb63dc83dccd5e2eb8e04e72ca739d41f01bdcbad2e0f"
+        },
+        {
+          "source": "f.example",
+          "day": "2026-11-05",
+          "title": "Camera sales rise in Q3 for major makers",
+          "url": "https://f.example/6",
+          "record_id": "f779a7339c665b87121aed7ba35bdbef00a999d8e7b98f027e9e24a68144b775"
+        }
+      ],
+      "fulltext": {
+        "status": "ok",
+        "url": "https://a.example/1",
+        "source": "a.example",
+        "chars": 818,
+        "text": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.\nAnalysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers_detail": [
+          {
+            "value": "12%",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as"
+          },
+          {
+            "value": "3 million",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for ca"
+          }
+        ],
+        "quotes": [
+          "The camera market will recover faster than anyone expected this year"
+        ]
+      },
+      "event_id": "E01"
+    },
+    {
+      "date_first": "2026-11-17",
+      "date_last": "2026-11-17",
+      "title": "Camera sales rise",
+      "records_count": 1,
+      "sources_count": 1,
+      "sources": [
+        "Reuters"
+      ],
+      "numbers_in_titles": [],
+      "numbers_detail": [],
+      "other_titles": [],
+      "theme": "Цены, пошлины, рынок",
+      "refs": [
+        {
+          "source": "Reuters",
+          "day": "2026-11-17",
+          "title": "Camera sales rise - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiAAA?oc=5",
+          "record_id": "824f3614eddfbceac5687ae739b07f843b12a0e8085d12553e9baa1f66bb3b06"
+        }
+      ],
+      "fulltext": {
+        "status": "ok",
+        "url": "https://resolved.example/AAA",
+        "source": "Reuters",
+        "chars": 818,
+        "text": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.\nAnalysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers_detail": [
+          {
+            "value": "12%",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as"
+          },
+          {
+            "value": "3 million",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for ca"
+          }
+        ],
+        "quotes": [
+          "The camera market will recover faster than anyone expected this year"
+        ]
+      },
+      "event_id": "E02"
+    },
+    {
+      "date_first": "2026-11-16",
+      "date_last": "2026-11-16",
+      "title": "Football camera gossip lottery",
+      "records_count": 1,
+      "sources_count": 1,
+      "sources": [
+        "X"
+      ],
+      "numbers_in_titles": [],
+      "numbers_detail": [],
+      "other_titles": [],
+      "theme": "Прочее",
+      "refs": [
+        {
+          "source": "X",
+          "day": "2026-11-16",
+          "title": "Football camera gossip lottery - X",
+          "url": "https://news.google.com/rss/articles/CBMiCCC?oc=5",
+          "record_id": "e9310e50da91ef9af6049cd86c0dbbcbcccc83aee74b825d83ec85b91a83e46f"
+        }
+      ],
+      "fulltext": null,
+      "event_id": "E03"
+    },
+    {
+      "date_first": "2026-11-16",
+      "date_last": "2026-11-16",
+      "title": "Lens makers cut prices",
+      "records_count": 1,
+      "sources_count": 1,
+      "sources": [
+        "BBC"
+      ],
+      "numbers_in_titles": [],
+      "numbers_detail": [],
+      "other_titles": [],
+      "theme": "Объективы",
+      "refs": [
+        {
+          "source": "BBC",
+          "day": "2026-11-16",
+          "title": "Lens makers cut prices - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiBBB?oc=5",
+          "record_id": "b64799398c15332a1e589f4f13539a5bfadd567279713c642d3c09eb4085de65"
+        }
+      ],
+      "fulltext": {
+        "status": "ok",
+        "url": "https://resolved.example/BBB",
+        "source": "BBC",
+        "chars": 818,
+        "text": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.\nAnalysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers_detail": [
+          {
+            "value": "12%",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as"
+          },
+          {
+            "value": "3 million",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for ca"
+          }
+        ],
+        "quotes": [
+          "The camera market will recover faster than anyone expected this year"
+        ]
+      },
+      "event_id": "E04"
+    },
+    {
+      "date_first": "2026-11-16",
+      "date_last": "2026-11-16",
+      "title": "Camera prices rise in Asia",
+      "records_count": 1,
+      "sources_count": 1,
+      "sources": [
+        "two.example"
+      ],
+      "numbers_in_titles": [],
+      "numbers_detail": [],
+      "other_titles": [],
+      "theme": "Прочее",
+      "refs": [
+        {
+          "source": "two.example",
+          "day": "2026-11-16",
+          "title": "Camera prices rise in Asia",
+          "url": "https://www.two.example/p",
+          "record_id": "83fa4376ae6720904a693ee076d044fb3e8e27d4b38bdb7bf6d7acde84212d8b"
+        }
+      ],
+      "fulltext": {
+        "status": "ok",
+        "url": "https://www.two.example/p",
+        "source": "two.example",
+        "chars": 818,
+        "text": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.\nAnalysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers_detail": [
+          {
+            "value": "12%",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as"
+          },
+          {
+            "value": "3 million",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for ca"
+          }
+        ],
+        "quotes": [
+          "The camera market will recover faster than anyone expected this year"
+        ]
+      },
+      "event_id": "E05"
+    },
+    {
+      "date_first": "2026-11-09",
+      "date_last": "2026-11-09",
+      "title": "Mirrorless camera market grows to $33M",
+      "records_count": 1,
+      "sources_count": 1,
+      "sources": [
+        "g.example"
+      ],
+      "numbers_in_titles": [
+        "$33M"
+      ],
+      "numbers_detail": [
+        {
+          "value": "$33M",
+          "context": "Mirrorless camera market grows to $33M"
+        }
+      ],
+      "other_titles": [],
+      "theme": "Беззеркальные и DSLR",
+      "refs": [
+        {
+          "source": "g.example",
+          "day": "2026-11-09",
+          "title": "Mirrorless camera market grows to $33M",
+          "url": "https://g.example/dead/7",
+          "record_id": "57f9b73d22789f25b474e334c0f69de06f5c45eacab032df212707d9fffec5e0"
+        }
+      ],
+      "fulltext": {
+        "status": "failed",
+        "attempts": [
+          "fetch_failed: HTTP 404 HTTP Error 404"
+        ]
+      },
+      "event_id": "E06"
+    },
+    {
+      "date_first": "2026-11-07",
+      "date_last": "2026-11-07",
+      "title": "Football lottery news about a camera",
+      "records_count": 1,
+      "sources_count": 1,
+      "sources": [
+        "c.example"
+      ],
+      "numbers_in_titles": [],
+      "numbers_detail": [],
+      "other_titles": [],
+      "theme": "Прочее",
+      "refs": [
+        {
+          "source": "c.example",
+          "day": "2026-11-07",
+          "title": "Football lottery news about a camera",
+          "url": "https://c.example/3",
+          "record_id": "e99ac89947e765b8d6d369dd62882c4c546ae614d1726437de571625b3c633a9"
+        }
+      ],
+      "fulltext": null,
+      "event_id": "E07"
+    },
+    {
+      "date_first": "2026-11-06",
+      "date_last": "2026-11-06",
+      "title": "Lens prices fall after weak demand",
+      "records_count": 1,
+      "sources_count": 1,
+      "sources": [
+        "b.example"
+      ],
+      "numbers_in_titles": [],
+      "numbers_detail": [],
+      "other_titles": [],
+      "theme": "Объективы",
+      "refs": [
+        {
+          "source": "b.example",
+          "day": "2026-11-06",
+          "title": "Lens prices fall after weak demand",
+          "url": "https://b.example/2",
+          "record_id": "642b50b6ad22036fa6712cc1ed827e0504e1596106c92b59afa7cd33c14abbc9"
+        }
+      ],
+      "fulltext": {
+        "status": "ok",
+        "url": "https://b.example/2",
+        "source": "b.example",
+        "chars": 818,
+        "text": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.\nAnalysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers_detail": [
+          {
+            "value": "12%",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as"
+          },
+          {
+            "value": "3 million",
+            "context": "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for ca"
+          }
+        ],
+        "quotes": [
+          "The camera market will recover faster than anyone expected this year"
+        ]
+      },
+      "event_id": "E08"
+    }
+  ],
+  "fulltext_summary": {
+    "ok": 5,
+    "failed": 1,
+    "fetch_failed": 1
+  },
+  "fulltext_log": [
+    "E06 [g.example] https://g.example/dead/7: fetch_failed: HTTP 404 HTTP Error 404"
+  ],
+  "data_sufficiency": [],
+  "trusted_domains": [],
+  "theme_trends": {
+    "period": [
+      "2026-10-29",
+      "2026-11-28"
+    ],
+    "mid": "2026-11-13",
+    "months": [
+      "2026-10",
+      "2026-11"
+    ],
+    "rows": {
+      "ИИ и вычислительная фотография": [
+        0,
+        0
+      ],
+      "Беззеркальные и DSLR": [
+        0,
+        1
+      ],
+      "Смартфонная фотография": [
+        0,
+        0
+      ],
+      "Объективы": [
+        0,
+        2
+      ],
+      "Плёнка и ретро": [
+        0,
+        0
+      ],
+      "Видео и кинокамеры": [
+        0,
+        0
+      ],
+      "Сенсоры и форматы": [
+        0,
+        0
+      ],
+      "Цены, пошлины, рынок": [
+        0,
+        3
+      ],
+      "Анонсы новинок": [
+        0,
+        0
+      ]
+    },
+    "total": [
+      0,
+      9
+    ],
+    "halves": {
+      "ИИ и вычислительная фотография": [
+        0,
+        0
+      ],
+      "Беззеркальные и DSLR": [
+        1,
+        0
+      ],
+      "Смартфонная фотография": [
+        0,
+        0
+      ],
+      "Объективы": [
+        1,
+        1
+      ],
+      "Плёнка и ретро": [
+        0,
+        0
+      ],
+      "Видео и кинокамеры": [
+        0,
+        0
+      ],
+      "Сенсоры и форматы": [
+        0,
+        0
+      ],
+      "Цены, пошлины, рынок": [
+        2,
+        1
+      ],
+      "Анонсы новинок": [
+        0,
+        0
+      ]
+    },
+    "total_halves": [
+      5,
+      4
+    ],
+    "undated": 0,
+    "outside_period": 0
+  },
+  "other_theme_terms": {
+    "events_without_theme": 3,
+    "words": [
+      [
+        "lottery",
+        2
+      ],
+      [
+        "football",
+        2
+      ]
+    ],
+    "pairs": []
+  },
+  "queries": [
+    "- основной (en): (\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\") | Google News: 3 (новых 3), GDELT: 5 (новых 5)",
+    "- бренды (en): (Canon OR Nikon OR Sony OR Fujifilm OR Panasonic OR Leica OR \"OM System\") (camera OR lens) | Google News: 3 (новых 0), GDELT: 5 (новых 0)",
+    "- технологии (en): (\"computational photography\" OR \"smartphone camera\" OR \"film photography\" OR \"global shutter\" OR \"AI camera\") | Google News: 3 (новых 0), GDELT: 5 (новых 0)"
+  ],
+  "manual_docs": [],
+  "extra_sources": {
+    "documents": [],
+    "schedule": [],
+    "markets": [],
+    "status": [
+      [
+        "Bing News «основной»",
+        "ok: записей 1, по теме 1, прямых ссылок на статьи 1"
+      ],
+      [
+        "Bing News «бренды»",
+        "ok: записей 1, по теме 1, прямых ссылок на статьи 1"
+      ],
+      [
+        "Bing News «технологии»",
+        "ok: записей 1, по теме 1, прямых ссылок на статьи 1"
+      ]
+    ]
+  },
+  "numeric_series": [
+    {
+      "series_id": "gdelt_timelinevol",
+      "source_id": "gdelt",
+      "metric": "timelinevol",
+      "entity": "search_query",
+      "unit": "source_defined",
+      "observations": [
+        {
+          "date": "20261101T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261102T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261103T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261104T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261105T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261106T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261107T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261108T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261109T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261110T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261111T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261112T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261113T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261114T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261115T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261116T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261117T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261118T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261119T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261120T000000Z",
+          "value": 31.0
+        },
+        {
+          "date": "20261121T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261122T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261123T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261124T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261125T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261126T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261127T000000Z",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "series_id": "wikipedia_views_canon",
+      "source_id": "wikipedia",
+      "metric": "pageviews",
+      "entity": "Canon",
+      "unit": "views_per_day",
+      "observations": [
+        {
+          "date": "20261101",
+          "value": 103
+        },
+        {
+          "date": "20261102",
+          "value": 106
+        },
+        {
+          "date": "20261103",
+          "value": 109
+        },
+        {
+          "date": "20261104",
+          "value": 112
+        },
+        {
+          "date": "20261105",
+          "value": 115
+        },
+        {
+          "date": "20261106",
+          "value": 118
+        },
+        {
+          "date": "20261107",
+          "value": 121
+        },
+        {
+          "date": "20261108",
+          "value": 124
+        },
+        {
+          "date": "20261109",
+          "value": 127
+        },
+        {
+          "date": "20261110",
+          "value": 130
+        },
+        {
+          "date": "20261111",
+          "value": 133
+        },
+        {
+          "date": "20261112",
+          "value": 136
+        },
+        {
+          "date": "20261113",
+          "value": 139
+        },
+        {
+          "date": "20261114",
+          "value": 142
+        },
+        {
+          "date": "20261115",
+          "value": 145
+        },
+        {
+          "date": "20261116",
+          "value": 148
+        },
+        {
+          "date": "20261117",
+          "value": 151
+        },
+        {
+          "date": "20261118",
+          "value": 154
+        },
+        {
+          "date": "20261119",
+          "value": 157
+        }
+      ]
+    },
+    {
+      "series_id": "wikipedia_views_nikon",
+      "source_id": "wikipedia",
+      "metric": "pageviews",
+      "entity": "Nikon",
+      "unit": "views_per_day",
+      "observations": [
+        {
+          "date": "20261101",
+          "value": 103
+        },
+        {
+          "date": "20261102",
+          "value": 106
+        },
+        {
+          "date": "20261103",
+          "value": 109
+        },
+        {
+          "date": "20261104",
+          "value": 112
+        },
+        {
+          "date": "20261105",
+          "value": 115
+        },
+        {
+          "date": "20261106",
+          "value": 118
+        },
+        {
+          "date": "20261107",
+          "value": 121
+        },
+        {
+          "date": "20261108",
+          "value": 124
+        },
+        {
+          "date": "20261109",
+          "value": 127
+        },
+        {
+          "date": "20261110",
+          "value": 130
+        },
+        {
+          "date": "20261111",
+          "value": 133
+        },
+        {
+          "date": "20261112",
+          "value": 136
+        },
+        {
+          "date": "20261113",
+          "value": 139
+        },
+        {
+          "date": "20261114",
+          "value": 142
+        },
+        {
+          "date": "20261115",
+          "value": 145
+        },
+        {
+          "date": "20261116",
+          "value": 148
+        },
+        {
+          "date": "20261117",
+          "value": 151
+        },
+        {
+          "date": "20261118",
+          "value": 154
+        },
+        {
+          "date": "20261119",
+          "value": 157
+        }
+      ]
+    },
+    {
+      "series_id": "wikipedia_views_sony",
+      "source_id": "wikipedia",
+      "metric": "pageviews",
+      "entity": "Sony",
+      "unit": "views_per_day",
+      "observations": [
+        {
+          "date": "20261101",
+          "value": 103
+        },
+        {
+          "date": "20261102",
+          "value": 106
+        },
+        {
+          "date": "20261103",
+          "value": 109
+        },
+        {
+          "date": "20261104",
+          "value": 112
+        },
+        {
+          "date": "20261105",
+          "value": 115
+        },
+        {
+          "date": "20261106",
+          "value": 118
+        },
+        {
+          "date": "20261107",
+          "value": 121
+        },
+        {
+          "date": "20261108",
+          "value": 124
+        },
+        {
+          "date": "20261109",
+          "value": 127
+        },
+        {
+          "date": "20261110",
+          "value": 130
+        },
+        {
+          "date": "20261111",
+          "value": 133
+        },
+        {
+          "date": "20261112",
+          "value": 136
+        },
+        {
+          "date": "20261113",
+          "value": 139
+        },
+        {
+          "date": "20261114",
+          "value": 142
+        },
+        {
+          "date": "20261115",
+          "value": 145
+        },
+        {
+          "date": "20261116",
+          "value": 148
+        },
+        {
+          "date": "20261117",
+          "value": 151
+        },
+        {
+          "date": "20261118",
+          "value": 154
+        },
+        {
+          "date": "20261119",
+          "value": 157
+        }
+      ]
+    }
+  ],
+  "topic": "photography equipment trends 2026",
+  "gdelt_query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")",
+  "google_news_query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")",
+  "created": "2026-11-28T12:00:00+00:00",
+  "digest": {
+    "topic": "photography equipment trends 2026",
+    "gdelt_query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")",
+    "google_news_query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")",
+    "period_days": 30,
+    "created_utc": "2026-11-28T12:00:00+00:00",
+    "current_run_only": true,
+    "gdelt": {
+      "received": 21,
+      "usable_records": 5,
+      "archive_inserted": 15,
+      "excluded": 0,
+      "excluded_by_term": {},
+      "off_topic": 6,
+      "sample_date_range": [
+        "20261105T100000Z",
+        "20261109T100000Z"
+      ],
+      "top_domains": [
+        [
+          "a.example",
+          1
+        ],
+        [
+          "b.example",
+          1
+        ],
+        [
+          "c.example",
+          1
+        ],
+        [
+          "f.example",
+          1
+        ],
+        [
+          "g.example",
+          1
+        ]
+      ],
+      "repeated_titles": [
+        {
+          "count": 2,
+          "title": "Camera sales rise in Q3 for major makers",
+          "sources": [
+            "GDELT"
+          ],
+          "links": [
+            "https://a.example/1",
+            "https://f.example/6"
+          ]
+        }
+      ],
+      "similar_title_candidates": [],
+      "top_title_words": [
+        [
+          "camera",
+          4
+        ],
+        [
+          "sales",
+          2
+        ],
+        [
+          "rise",
+          2
+        ],
+        [
+          "major",
+          2
+        ],
+        [
+          "makers",
+          2
+        ],
+        [
+          "lens",
+          1
+        ],
+        [
+          "prices",
+          1
+        ],
+        [
+          "fall",
+          1
+        ],
+        [
+          "weak",
+          1
+        ],
+        [
+          "demand",
+          1
+        ],
+        [
+          "football",
+          1
+        ],
+        [
+          "lottery",
+          1
+        ],
+        [
+          "mirrorless",
+          1
+        ],
+        [
+          "market",
+          1
+        ],
+        [
+          "grows",
+          1
+        ]
+      ],
+      "timeline_volume_points": 27,
+      "timeline_tone_points": 0,
+      "timeline_volume_spikes": [
+        {
+          "metric": "timelinevol",
+          "date": "20261120T000000Z",
+          "value": 31.0
+        }
+      ]
+    },
+    "google_news": {
+      "unique_records": 3,
+      "archive_inserted": 9,
+      "excluded": 0,
+      "excluded_by_term": {},
+      "off_topic": 0,
+      "sources": 3,
+      "top_sources": [
+        [
+          "Reuters",
+          1
+        ],
+        [
+          "X",
+          1
+        ],
+        [
+          "BBC",
+          1
+        ]
+      ],
+      "by_day": {
+        "20261116": 2,
+        "20261117": 1
+      },
+      "description_quality": {
+        "additional_text": 2,
+        "title_duplicate": 1,
+        "empty": 0
+      },
+      "repeated_titles": [],
+      "similar_title_candidates": [],
+      "windows": [
+        {
+          "start": "2026-10-30",
+          "end_exclusive": "2026-11-06",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-06",
+          "end_exclusive": "2026-11-13",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-13",
+          "end_exclusive": "2026-11-20",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-20",
+          "end_exclusive": "2026-11-27",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-27",
+          "end_exclusive": "2026-11-29",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-10-30",
+          "end_exclusive": "2026-11-06",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "бренды"
+        },
+        {
+          "start": "2026-11-06",
+          "end_exclusive": "2026-11-13",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "бренды"
+        },
+        {
+          "start": "2026-11-13",
+          "end_exclusive": "2026-11-20",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "бренды"
+        },
+        {
+          "start": "2026-11-20",
+          "end_exclusive": "2026-11-27",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "бренды"
+        },
+        {
+          "start": "2026-11-27",
+          "end_exclusive": "2026-11-29",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "бренды"
+        },
+        {
+          "start": "2026-10-30",
+          "end_exclusive": "2026-11-06",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "технологии"
+        },
+        {
+          "start": "2026-11-06",
+          "end_exclusive": "2026-11-13",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "технологии"
+        },
+        {
+          "start": "2026-11-13",
+          "end_exclusive": "2026-11-20",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "технологии"
+        },
+        {
+          "start": "2026-11-20",
+          "end_exclusive": "2026-11-27",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "технологии"
+        },
+        {
+          "start": "2026-11-27",
+          "end_exclusive": "2026-11-29",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "технологии"
+        }
+      ],
+      "any_window_at_limit": false,
+      "coverage_date_range": [
+        "20261116",
+        "20261117"
+      ]
+    },
+    "wikipedia": {
+      "articles": {
+        "Canon": 2470,
+        "Nikon": 2470,
+        "Sony": 2470
+      },
+      "total_views": 7410
+    },
+    "interpretation_limits": [
+      "Отчёт содержит только записи текущего запуска; SQLite используется как архив.",
+      "GDELT ArtList — ограниченная выборка публикаций, а не полный перечень материалов за период.",
+      "GDELT seendate — время обнаружения материала системой GDELT, не обязательно дата публикации.",
+      "Google News RSS может ограничивать выдачу и ранжировать результаты; интервалы не гарантируют полноту.",
+      "Описание Google News — краткий фрагмент, а не полный текст статьи.",
+      "Повторяющиеся и похожие заголовки требуют проверки ссылок; сходство не доказывает перепечатку.",
+      "Число публикаций и просмотры Wikipedia не измеряют объём финансирования, число закрытых проектов или инвестиционные потоки.",
+      "Скрипт не делает вывод о подтверждении гипотезы: он предоставляет материал для анализа."
+    ]
+  },
+  "gdelt_articles": [
+    {
+      "title": "Camera sales rise in Q3 for major makers",
+      "title_norm": "camera sales rise in q3 for major makers",
+      "url": "https://a.example/1",
+      "domain": "a.example",
+      "seen": "20261105T100000Z",
+      "language": "English",
+      "country": "US",
+      "source": "GDELT",
+      "query_label": "основной"
+    },
+    {
+      "title": "Lens prices fall after weak demand",
+      "title_norm": "lens prices fall after weak demand",
+      "url": "https://b.example/2",
+      "domain": "b.example",
+      "seen": "20261106T100000Z",
+      "language": "English",
+      "country": "UK",
+      "source": "GDELT",
+      "query_label": "основной"
+    },
+    {
+      "title": "Football lottery news about a camera",
+      "title_norm": "football lottery news about a camera",
+      "url": "https://c.example/3",
+      "domain": "c.example",
+      "seen": "20261107T100000Z",
+      "language": "",
+      "country": "",
+      "source": "GDELT",
+      "query_label": "основной"
+    },
+    {
+      "title": "Camera sales rise in Q3 for major makers",
+      "title_norm": "camera sales rise in q3 for major makers",
+      "url": "https://f.example/6",
+      "domain": "f.example",
+      "seen": "20261105T110000Z",
+      "language": "",
+      "country": "",
+      "source": "GDELT",
+      "query_label": "основной"
+    },
+    {
+      "title": "Mirrorless camera market grows to $33M",
+      "title_norm": "mirrorless camera market grows to 33m",
+      "url": "https://g.example/dead/7",
+      "domain": "g.example",
+      "seen": "20261109T100000Z",
+      "language": "",
+      "country": "",
+      "source": "GDELT",
+      "query_label": "основной"
+    }
+  ],
+  "gdelt_timeline": [
+    {
+      "metric": "timelinevol",
+      "date": "20261101T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261102T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261103T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261104T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261105T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261106T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261107T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261108T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261109T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261110T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261111T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261112T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261113T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261114T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261115T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261116T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261117T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261118T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261119T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261120T000000Z",
+      "value": 31.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261121T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261122T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261123T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261124T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261125T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261126T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261127T000000Z",
+      "value": 1.0
+    }
+  ],
+  "google_news": [
+    {
+      "id": "824f3614eddfbceac5687ae739b07f843b12a0e8085d12553e9baa1f66bb3b06",
+      "title": "Camera sales rise - Reuters",
+      "title_norm": "camera sales rise",
+      "link": "https://news.google.com/rss/articles/CBMiAAA?oc=5",
+      "clean_link": "https://news.google.com/rss/articles/CBMiAAA?oc=5",
+      "source": "Reuters",
+      "published": "20261117080000",
+      "description": "Camera sales rise Reuters",
+      "description_status": "TITLE_DUPLICATE",
+      "window_start": "2026-10-30",
+      "window_end_exclusive": "2026-11-06",
+      "query_label": "основной"
+    },
+    {
+      "id": "e9310e50da91ef9af6049cd86c0dbbcbcccc83aee74b825d83ec85b91a83e46f",
+      "title": "Football camera gossip lottery - X",
+      "title_norm": "football camera gossip lottery",
+      "link": "https://news.google.com/rss/articles/CBMiCCC?oc=5",
+      "clean_link": "https://news.google.com/rss/articles/CBMiCCC?oc=5",
+      "source": "X",
+      "published": "20261116090000",
+      "description": "football",
+      "description_status": "ADDITIONAL_TEXT",
+      "window_start": "2026-10-30",
+      "window_end_exclusive": "2026-11-06",
+      "query_label": "основной"
+    },
+    {
+      "id": "b64799398c15332a1e589f4f13539a5bfadd567279713c642d3c09eb4085de65",
+      "title": "Lens makers cut prices - BBC",
+      "title_norm": "lens makers cut prices",
+      "link": "https://news.google.com/rss/articles/CBMiBBB?oc=5",
+      "clean_link": "https://news.google.com/rss/articles/CBMiBBB?oc=5",
+      "source": "BBC",
+      "published": "20261116080000",
+      "description": "Lens makers cut prices after weak demand in the camera market.",
+      "description_status": "ADDITIONAL_TEXT",
+      "window_start": "2026-10-30",
+      "window_end_exclusive": "2026-11-06",
+      "query_label": "основной"
+    }
+  ],
+  "google_news_windows": [
+    {
+      "start": "2026-10-30",
+      "end_exclusive": "2026-11-06",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-06",
+      "end_exclusive": "2026-11-13",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-13",
+      "end_exclusive": "2026-11-20",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-20",
+      "end_exclusive": "2026-11-27",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-27",
+      "end_exclusive": "2026-11-29",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-10-30",
+      "end_exclusive": "2026-11-06",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "бренды"
+    },
+    {
+      "start": "2026-11-06",
+      "end_exclusive": "2026-11-13",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "бренды"
+    },
+    {
+      "start": "2026-11-13",
+      "end_exclusive": "2026-11-20",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "бренды"
+    },
+    {
+      "start": "2026-11-20",
+      "end_exclusive": "2026-11-27",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "бренды"
+    },
+    {
+      "start": "2026-11-27",
+      "end_exclusive": "2026-11-29",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "бренды"
+    },
+    {
+      "start": "2026-10-30",
+      "end_exclusive": "2026-11-06",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "технологии"
+    },
+    {
+      "start": "2026-11-06",
+      "end_exclusive": "2026-11-13",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "технологии"
+    },
+    {
+      "start": "2026-11-13",
+      "end_exclusive": "2026-11-20",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "технологии"
+    },
+    {
+      "start": "2026-11-20",
+      "end_exclusive": "2026-11-27",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "технологии"
+    },
+    {
+      "start": "2026-11-27",
+      "end_exclusive": "2026-11-29",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "технологии"
+    }
+  ],
+  "wikipedia_views": {
+    "Canon": [
+      {
+        "date": "20261101",
+        "views": 103
+      },
+      {
+        "date": "20261102",
+        "views": 106
+      },
+      {
+        "date": "20261103",
+        "views": 109
+      },
+      {
+        "date": "20261104",
+        "views": 112
+      },
+      {
+        "date": "20261105",
+        "views": 115
+      },
+      {
+        "date": "20261106",
+        "views": 118
+      },
+      {
+        "date": "20261107",
+        "views": 121
+      },
+      {
+        "date": "20261108",
+        "views": 124
+      },
+      {
+        "date": "20261109",
+        "views": 127
+      },
+      {
+        "date": "20261110",
+        "views": 130
+      },
+      {
+        "date": "20261111",
+        "views": 133
+      },
+      {
+        "date": "20261112",
+        "views": 136
+      },
+      {
+        "date": "20261113",
+        "views": 139
+      },
+      {
+        "date": "20261114",
+        "views": 142
+      },
+      {
+        "date": "20261115",
+        "views": 145
+      },
+      {
+        "date": "20261116",
+        "views": 148
+      },
+      {
+        "date": "20261117",
+        "views": 151
+      },
+      {
+        "date": "20261118",
+        "views": 154
+      },
+      {
+        "date": "20261119",
+        "views": 157
+      }
+    ],
+    "Nikon": [
+      {
+        "date": "20261101",
+        "views": 103
+      },
+      {
+        "date": "20261102",
+        "views": 106
+      },
+      {
+        "date": "20261103",
+        "views": 109
+      },
+      {
+        "date": "20261104",
+        "views": 112
+      },
+      {
+        "date": "20261105",
+        "views": 115
+      },
+      {
+        "date": "20261106",
+        "views": 118
+      },
+      {
+        "date": "20261107",
+        "views": 121
+      },
+      {
+        "date": "20261108",
+        "views": 124
+      },
+      {
+        "date": "20261109",
+        "views": 127
+      },
+      {
+        "date": "20261110",
+        "views": 130
+      },
+      {
+        "date": "20261111",
+        "views": 133
+      },
+      {
+        "date": "20261112",
+        "views": 136
+      },
+      {
+        "date": "20261113",
+        "views": 139
+      },
+      {
+        "date": "20261114",
+        "views": 142
+      },
+      {
+        "date": "20261115",
+        "views": 145
+      },
+      {
+        "date": "20261116",
+        "views": 148
+      },
+      {
+        "date": "20261117",
+        "views": 151
+      },
+      {
+        "date": "20261118",
+        "views": 154
+      },
+      {
+        "date": "20261119",
+        "views": 157
+      }
+    ],
+    "Sony": [
+      {
+        "date": "20261101",
+        "views": 103
+      },
+      {
+        "date": "20261102",
+        "views": 106
+      },
+      {
+        "date": "20261103",
+        "views": 109
+      },
+      {
+        "date": "20261104",
+        "views": 112
+      },
+      {
+        "date": "20261105",
+        "views": 115
+      },
+      {
+        "date": "20261106",
+        "views": 118
+      },
+      {
+        "date": "20261107",
+        "views": 121
+      },
+      {
+        "date": "20261108",
+        "views": 124
+      },
+      {
+        "date": "20261109",
+        "views": 127
+      },
+      {
+        "date": "20261110",
+        "views": 130
+      },
+      {
+        "date": "20261111",
+        "views": 133
+      },
+      {
+        "date": "20261112",
+        "views": 136
+      },
+      {
+        "date": "20261113",
+        "views": 139
+      },
+      {
+        "date": "20261114",
+        "views": 142
+      },
+      {
+        "date": "20261115",
+        "views": 145
+      },
+      {
+        "date": "20261116",
+        "views": 148
+      },
+      {
+        "date": "20261117",
+        "views": 151
+      },
+      {
+        "date": "20261118",
+        "views": 154
+      },
+      {
+        "date": "20261119",
+        "views": 157
+      }
+    ]
+  },
+  "diagnostics": {
+    "gdelt_artlist": {
+      "status": 200,
+      "error": null
+    },
+    "gdelt_artlist_by_query": [
+      {
+        "query": "основной",
+        "diagnostic": {
+          "status": 200,
+          "error": null
+        }
+      },
+      {
+        "query": "бренды",
+        "diagnostic": {
+          "status": 200,
+          "error": null
+        }
+      },
+      {
+        "query": "технологии",
+        "diagnostic": {
+          "status": 200,
+          "error": null
+        }
+      }
+    ],
+    "gdelt_timeline": [
+      {
+        "status": 200,
+        "error": null,
+        "metric": "timelinevol"
+      }
+    ],
+    "google_news": [
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-10-30",
+        "window_end_exclusive": "2026-11-06",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-06",
+        "window_end_exclusive": "2026-11-13",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-13",
+        "window_end_exclusive": "2026-11-20",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-20",
+        "window_end_exclusive": "2026-11-27",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-27",
+        "window_end_exclusive": "2026-11-29",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-10-30",
+        "window_end_exclusive": "2026-11-06",
+        "query_label": "бренды"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-06",
+        "window_end_exclusive": "2026-11-13",
+        "query_label": "бренды"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-13",
+        "window_end_exclusive": "2026-11-20",
+        "query_label": "бренды"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-20",
+        "window_end_exclusive": "2026-11-27",
+        "query_label": "бренды"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-27",
+        "window_end_exclusive": "2026-11-29",
+        "query_label": "бренды"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-10-30",
+        "window_end_exclusive": "2026-11-06",
+        "query_label": "технологии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-06",
+        "window_end_exclusive": "2026-11-13",
+        "query_label": "технологии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-13",
+        "window_end_exclusive": "2026-11-20",
+        "query_label": "технологии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-20",
+        "window_end_exclusive": "2026-11-27",
+        "query_label": "технологии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-27",
+        "window_end_exclusive": "2026-11-29",
+        "query_label": "технологии"
+      }
+    ],
+    "wikipedia": [
+      {
+        "status": 200,
+        "error": null,
+        "article": "Canon"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "article": "Nikon"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "article": "Sony"
+      }
+    ]
+  }
+}

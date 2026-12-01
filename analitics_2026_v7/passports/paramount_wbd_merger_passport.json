@@ -1,0 +1,159 @@
+{
+  "forecast_question": "Будет ли до 31 декабря 2026 года официально завершена сделка по объединению Paramount Skydance и Warner Bros. Discovery (юридически закрыта, компании объединены под единым контролем)?",
+  "resolution_criterion": "ДА, если до 31.12.2026 стороны официально объявили о закрытии (завершении) сделки по объединению Paramount Skydance и Warner Bros. Discovery, и активы Warner Bros. Discovery перешли под контроль объединённой компании. Подписание соглашения, одобрения советов директоров и акционеров, заявки на регуляторное одобрение, слухи и предложения без закрытия сделки не считаются. Иначе НЕТ.",
+  "deadline": "2026-12-31",
+  "geography": "США, Европейский союз, Великобритания; источники на английском языке",
+  "subject": "Paramount Skydance and Warner Bros. Discovery merger",
+  "verification_source": "пресс-релизы Paramount Skydance и Warner Bros. Discovery, документы SEC, решения Минюста США (DOJ), FTC, FCC и Еврокомиссии",
+  "search_query": "(Paramount OR Skydance) (\"Warner Bros\" OR WBD) (merger OR acquisition OR deal OR takeover)",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(Paramount OR Skydance) (\"Warner Bros\" OR WBD) (merger OR acquisition OR deal OR takeover)"
+    },
+    {
+      "label": "регуляторы",
+      "lang": "en",
+      "query": "(Paramount OR Skydance) (\"Warner Bros\") (antitrust OR DOJ OR FCC OR FTC OR \"European Commission\" OR approval)"
+    },
+    {
+      "label": "акционеры и финансирование",
+      "lang": "en",
+      "query": "(Paramount OR Skydance) (\"Warner Bros\" OR WBD) (shareholders OR bid OR offer OR financing OR board)"
+    }
+  ],
+  "entities": [
+    "Paramount Skydance",
+    "Warner Bros. Discovery",
+    "David Ellison",
+    "David Zaslav",
+    "Larry Ellison",
+    "CNN",
+    "CBS",
+    "HBO Max",
+    "Department of Justice",
+    "FCC"
+  ],
+  "aliases": [
+    "Paramount",
+    "Skydance",
+    "Warner Bros",
+    "WBD",
+    "Warner Bros. Discovery",
+    "Paramount Global"
+  ],
+  "exclude_terms": [
+    "trailer",
+    "giveaway",
+    "horoscope"
+  ],
+  "must_have": [
+    [
+      "paramount",
+      "skydance",
+      "warner",
+      "wbd"
+    ],
+    [
+      "merger",
+      "merge",
+      "acquisition",
+      "acquire",
+      "takeover",
+      "deal",
+      "bid",
+      "offer",
+      "buyout",
+      "antitrust"
+    ]
+  ],
+  "themes": {
+    "Условия сделки и цена": [
+      "billion",
+      "per share",
+      "offer",
+      "bid",
+      "valuation",
+      "financing",
+      "debt",
+      "price"
+    ],
+    "Регуляторы и антитрест": [
+      "antitrust",
+      "doj",
+      "justice department",
+      "ftc",
+      "fcc",
+      "regulator",
+      "european commission",
+      "approval",
+      "review"
+    ],
+    "Акционеры и советы директоров": [
+      "shareholder",
+      "board",
+      "vote",
+      "proxy",
+      "special committee",
+      "stockholder"
+    ],
+    "Конкурирующие предложения": [
+      "rival",
+      "competing",
+      "counterbid",
+      "hostile",
+      "alternative",
+      "netflix",
+      "comcast"
+    ],
+    "Политика и вмешательство": [
+      "trump",
+      "white house",
+      "senator",
+      "congress",
+      "lawmakers",
+      "political"
+    ],
+    "Активы и новости (CNN, CBS, HBO)": [
+      "cnn",
+      "cbs",
+      "hbo",
+      "nickelodeon",
+      "studio",
+      "streaming",
+      "layoffs",
+      "spin-off"
+    ],
+    "Закрытие сделки": [
+      "close",
+      "closing",
+      "completed",
+      "finalize",
+      "finalized",
+      "expected to close"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "sources": ["bloomberg"],
+  "source_settings": {"bloomberg": {"max_queries": 2}},
+  "evidence_for": [
+    "Совет директоров и акционеры обеих компаний одобряют сделку, согласованы цена и условия",
+    "Регуляторы (DOJ, FCC, Еврокомиссия) выдают одобрения без блокирующих условий или сроки рассмотрения укладываются в 2026 год",
+    "Финансирование сделки подтверждено, стороны называют конкретную дату закрытия"
+  ],
+  "evidence_against": [
+    "Предложения остаются неформальными или отклоняются советом директоров",
+    "Регуляторы начинают углублённую проверку или подают иски, сроки сдвигаются за 2026 год",
+    "Появляются конкурирующие предложения или сделка с другим покупателем",
+    "Акционеры голосуют против или финансирование не закрыто"
+  ],
+  "historical_reference_group": "Крупные медиасделки США с регуляторной проверкой: Disney и 21st Century Fox (2017-2019), AT&T и Time Warner (2016-2018), Warner Media и Discovery (2021-2022), Paramount и Skydance (2024-2025)",
+  "collection_days": 212
+}

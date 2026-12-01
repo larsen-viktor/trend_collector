@@ -1,0 +1,115 @@
+TREND COLLECTOR 20.0 — ИССЛЕДОВАТЕЛЬСКАЯ ВЫЖИМКА
+ТЕМА: photography equipment trends 2026
+GDELT QUERY: ("mirrorless camera" OR "camera lens" OR "photography gear")
+GOOGLE NEWS QUERY: ("mirrorless camera" OR "camera lens" OR "photography gear")
+ПЕРИОД: 30 дней
+СОБРАНО UTC: 2026-11-28T12:00:00+00:00
+
+== КАЧЕСТВО И ОБЪЁМ СБОРА ==
+GDELT: получено 21, пригодных 5
+Google News: уникальных публикаций 3
+Исключено по exclude_terms: GDELT 0 ; Google News 0 
+Отсеяно как не по теме (must_have): GDELT 6; Google News 0 (с повторами по окнам)
+Описания Google News: дополнительный текст 2; повтор заголовка 1; пустые 0.
+Google News: хотя бы одно временное окно достигло лимита 100: НЕТ
+
+== GOOGLE NEWS: ПУБЛИКАЦИИ ПО ДНЯМ ==
+2026-11-16: 2
+2026-11-17: 1
+
+== GOOGLE NEWS: ИСТОЧНИКИ ==
+Reuters: 1
+X: 1
+BBC: 1
+
+== GOOGLE NEWS: СОДЕРЖАНИЕ (ДО 80 ЗАПИСЕЙ, ВСЕГО 3) ==
+2026-11-17 | Reuters | [TITLE_DUPLICATE] Camera sales rise - Reuters
+    ОПИСАНИЕ: Camera sales rise Reuters
+    URL: https://news.google.com/rss/articles/CBMiAAA?oc=5
+2026-11-16 | X | [ADDITIONAL_TEXT] Football camera gossip lottery - X
+    ОПИСАНИЕ: football
+    URL: https://news.google.com/rss/articles/CBMiCCC?oc=5
+2026-11-16 | BBC | [ADDITIONAL_TEXT] Lens makers cut prices - BBC
+    ОПИСАНИЕ: Lens makers cut prices after weak demand in the camera market.
+    URL: https://news.google.com/rss/articles/CBMiBBB?oc=5
+
+== GDELT: ДОМЕНЫ ==
+a.example: 1
+b.example: 1
+c.example: 1
+f.example: 1
+g.example: 1
+
+== GDELT: ПОВТОРЯЮЩИЕСЯ ЗАГОЛОВКИ ==
+2 раз: Camera sales rise in Q3 for major makers | источники: GDELT
+
+== GDELT: ПОХОЖИЕ ЗАГОЛОВКИ (КАНДИДАТЫ ДЛЯ ПРОВЕРКИ) ==
+нет кандидатов
+
+== GDELT: СВЕЖИЕ ЗАГОЛОВКИ (ДО 80, ВСЕГО 5) ==
+2026-11-05 | a.example | Camera sales rise in Q3 for major makers
+    URL: https://a.example/1
+2026-11-06 | b.example | Lens prices fall after weak demand
+    URL: https://b.example/2
+2026-11-07 | c.example | Football lottery news about a camera
+    URL: https://c.example/3
+2026-11-05 | f.example | Camera sales rise in Q3 for major makers
+    URL: https://f.example/6
+2026-11-09 | g.example | Mirrorless camera market grows to $33M
+    URL: https://g.example/dead/7
+
+== GDELT TIMELINE ==
+timelinevol: 27 точек
+  2026-11-01: 2.0
+  2026-11-02: 3.0
+  2026-11-03: 1.0
+  2026-11-04: 2.0
+  2026-11-05: 3.0
+  2026-11-06: 1.0
+  2026-11-07: 2.0
+  2026-11-08: 3.0
+  2026-11-09: 1.0
+  2026-11-10: 2.0
+  2026-11-11: 3.0
+  2026-11-12: 1.0
+  2026-11-13: 2.0
+  2026-11-14: 3.0
+  2026-11-15: 1.0
+  2026-11-16: 2.0
+  2026-11-17: 3.0
+  2026-11-18: 1.0
+  2026-11-19: 2.0
+  2026-11-20: 31.0
+  2026-11-21: 1.0
+  2026-11-22: 2.0
+  2026-11-23: 3.0
+  2026-11-24: 1.0
+  2026-11-25: 2.0
+  2026-11-26: 3.0
+  2026-11-27: 1.0
+timelinetone: 0 точек
+
+== WIKIPEDIA PAGEVIEWS ==
+Canon: 2470 просмотров за полученный ряд
+Nikon: 2470 просмотров за полученный ряд
+Sony: 2470 просмотров за полученный ряд
+
+== ОГРАНИЧЕНИЯ И ИНТЕРПРЕТАЦИЯ ==
+- Отчёт содержит только записи текущего запуска; SQLite используется как архив.
+- GDELT ArtList — ограниченная выборка публикаций, а не полный перечень материалов за период.
+- GDELT seendate — время обнаружения материала системой GDELT, не обязательно дата публикации.
+- Google News RSS может ограничивать выдачу и ранжировать результаты; интервалы не гарантируют полноту.
+- Описание Google News — краткий фрагмент, а не полный текст статьи.
+- Повторяющиеся и похожие заголовки требуют проверки ссылок; сходство не доказывает перепечатку.
+- Число публикаций и просмотры Wikipedia не измеряют объём финансирования, число закрытых проектов или инвестиционные потоки.
+- Скрипт не делает вывод о подтверждении гипотезы: он предоставляет материал для анализа.
+
+== ЗАПРОСЫ ==
+- основной (en): ("mirrorless camera" OR "camera lens" OR "photography gear") | Google News: 3 (новых 3), GDELT: 5 (новых 5)
+- бренды (en): (Canon OR Nikon OR Sony OR Fujifilm OR Panasonic OR Leica OR "OM System") (camera OR lens) | Google News: 3 (новых 0), GDELT: 5 (новых 0)
+- технологии (en): ("computational photography" OR "smartphone camera" OR "film photography" OR "global shutter" OR "AI camera") | Google News: 3 (новых 0), GDELT: 5 (новых 0)
+
+== ДОПОЛНИТЕЛЬНЫЕ ИСТОЧНИКИ ==
+- Bing News «основной»: ok: записей 1, по теме 1, прямых ссылок на статьи 1
+- Bing News «бренды»: ok: записей 1, по теме 1, прямых ссылок на статьи 1
+- Bing News «технологии»: ok: записей 1, по теме 1, прямых ссылок на статьи 1

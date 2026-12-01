@@ -1,0 +1,156 @@
+{
+  "forecast_question": "Какие направления фототехники (ИИ и вычислительная фотография, беззеркальные камеры, смартфонная фотография, объективы, плёнка, видео, сенсоры и форматы, цены и рынок) упоминаются в новостях чаще во второй половине периода, чем в первой?",
+  "resolution_criterion": "Блок «динамика тем по месяцам» в пакете: сравнение доли публикаций с терминами темы в первой и во второй половине периода. Тема считается растущей, если её доля во второй половине выше, чем в первой, и в сумме набрано не меньше 5 публикаций.",
+  "deadline": "2026-12-31",
+  "geography": "мировой рынок фототехники (англоязычные источники)",
+  "subject": "photography equipment trends 2026",
+  "verification_source": "внешней проверки нет: оценка по подсчёту публикаций в самом отчёте",
+  "search_query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")",
+  "search_queries": [
+    {
+      "label": "основной",
+      "lang": "en",
+      "query": "(\"mirrorless camera\" OR \"camera lens\" OR \"photography gear\")"
+    },
+    {
+      "label": "бренды",
+      "lang": "en",
+      "query": "(Canon OR Nikon OR Sony OR Fujifilm OR Panasonic OR Leica OR \"OM System\") (camera OR lens)"
+    },
+    {
+      "label": "технологии",
+      "lang": "en",
+      "query": "(\"computational photography\" OR \"smartphone camera\" OR \"film photography\" OR \"global shutter\" OR \"AI camera\")"
+    }
+  ],
+  "entities": [
+    "Canon",
+    "Nikon",
+    "Sony",
+    "Fujifilm",
+    "Panasonic",
+    "OM System",
+    "Leica",
+    "Sigma",
+    "Hasselblad"
+  ],
+  "aliases": [
+    "photography equipment",
+    "camera gear",
+    "imaging"
+  ],
+  "exclude_terms": [
+    "security camera",
+    "surveillance camera",
+    "cctv",
+    "doorbell",
+    "dash cam",
+    "dashcam",
+    "webcam",
+    "spy camera",
+    "body camera",
+    "bodycam",
+    "trail camera",
+    "contact lens",
+    "google lens"
+  ],
+  "must_have": [
+    "camera",
+    "lens",
+    "photograph",
+    "mirrorless",
+    "dslr",
+    "leica",
+    "fujifilm",
+    "nikon",
+    "canon",
+    "om system"
+  ],
+  "themes": {
+    "ИИ и вычислительная фотография": [
+      "computational photography",
+      "artificial intelligence",
+      "generative ai",
+      "ai-powered",
+      "ai-driven",
+      "ai camera",
+      "ai photo",
+      "ai image"
+    ],
+    "Беззеркальные и DSLR": [
+      "mirrorless",
+      "dslr"
+    ],
+    "Смартфонная фотография": [
+      "smartphone camera",
+      "phone camera",
+      "iphone camera",
+      "pixel camera",
+      "camera phone",
+      "smartphone photography",
+      "periscope"
+    ],
+    "Объективы": [
+      "lens"
+    ],
+    "Плёнка и ретро": [
+      "film camera",
+      "film photography",
+      "analog photography",
+      "35mm",
+      "instant camera",
+      "polaroid",
+      "instax"
+    ],
+    "Видео и кинокамеры": [
+      "video camera",
+      "cinema camera",
+      "vlog",
+      "hybrid camera",
+      "video recording"
+    ],
+    "Сенсоры и форматы": [
+      "image sensor",
+      "global shutter",
+      "stacked",
+      "medium format",
+      "full-frame",
+      "full frame",
+      "aps-c"
+    ],
+    "Цены, пошлины, рынок": [
+      "tariff",
+      "price increase",
+      "price hike",
+      "raises price",
+      "shipments",
+      "market share",
+      "discontinue",
+      "sales"
+    ],
+    "Анонсы новинок": [
+      "announces",
+      "unveils",
+      "launches",
+      "new camera"
+    ]
+  },
+  "required_data": [],
+  "rss_feeds": [],
+  "official_pages": [],
+  "federal_register_queries": [],
+  "launch_library": null,
+  "prediction_markets": [],
+  "site_searches": [],
+  "evidence_for": [
+    "Доля публикаций с терминами темы во второй половине периода выше, чем в первой",
+    "Рост виден по нескольким независимым источникам, а не по одной новинке"
+  ],
+  "evidence_against": [
+    "Рост объясняется одной новинкой или одним событием",
+    "Меньше 5 публикаций за период (пометка «мало данных»)",
+    "Рост виден только в последних месяцах (возможен эффект источников)"
+  ],
+  "historical_reference_group": "",
+  "collection_days": 325
+}

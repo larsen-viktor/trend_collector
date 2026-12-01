@@ -1,0 +1,107 @@
+ЗАДАЧА
+Ты помогаешь сделать смысловую выжимку по автоматически собранным публикациям.
+Ниже: паспорт прогноза, блок «достаточность данных», события по темам и (если есть) ручные материалы.
+Публикации об одном событии скрипт склеил автоматически; склейка неидеальна, поэтому один сюжет
+может быть разбит на несколько событий внутри темы или повторяться на разных языках.
+
+ПРАВИЛА (обязательные)
+1. Используй только данные из этого файла. Свои знания о теме не добавляй.
+2. Каждое утверждение сопровождай ссылкой на событие в квадратных скобках, например [E03].
+3. Помечай тип каждого утверждения: ФАКТ, ЗАЯВЛЕНИЕ (укажи, чьё), МНЕНИЕ, ПРОГНОЗ.
+4. Если событие подтверждено только заголовками, пиши «по заголовку» и не додумывай подробности.
+5. Не придумывай числа. Числа найдены скриптом автоматически: сверяй их с заголовком события.
+6. Если источники противоречат друг другу, покажи оба варианта.
+7. Ссылок на статьи в этом файле нет, открывать их не нужно.
+8. Блок «достаточность данных» построен на совпадении слов из паспорта и не доказывает факт: скрипт не
+   отличает «выполнено» от «планируется». Проверь приведённые предложения: если они говорят о планах,
+   ожиданиях или прошлых демонстрациях, а не о выполнении пункта, так и напиши.
+   Пункты со статусом «найдено только в сторонних источниках, не засчитано» не считай подтверждёнными:
+   пиши «косвенные признаки» или «данных нет».
+9. Блок «оценки рынков прогнозов» это мнения участников рынка. Используй их только как ориентир для
+   сравнения, не как свидетельство.
+10. Первоисточники (документы регуляторов, официальные страницы, расписание запусков) важнее пересказов
+    в СМИ. При расхождении покажи оба варианта. Даты в расписании запусков переносятся.
+11. Блок «динамика тем по месяцам» посчитан скриптом по заголовкам. Утверждения о росте или падении
+    темы основывай на нём (ссылайся как [динамика тем]), сравнивай доли, а не только штуки, и не делай
+    вывода при пометке «мало данных». Числа в этом блоке не пересчитывай и не придумывай.
+12. Блок «словарь тем: частые слова» служебный: он нужен для настройки паспорта, не используй его
+    как факты о теме.
+
+ФОРМАТ ОТВЕТА
+1. Хронология по темам: дата, что произошло, метка, ссылка [E..]. Внутри темы объединяй события одного сюжета.
+2. Что данные говорят по главному вопросу: по каждому пункту критерия разрешения написать «подтверждено в данных», «косвенные признаки» или «данных нет».
+3. Противоречия и неясности.
+4. Чего не хватает и какие первоисточники стоит проверить отдельно.
+
+================================================================
+ПАСПОРТ ПРОГНОЗА
+forecast_question: Есть ли хотя бы одна тема-кандидат из блока themes, которая встречается в шорт-листах 2026 года минимум у двух из четырёх премий (Hugo, Nebula, Locus, Arthur C. Clarke)?
+resolution_criterion: Официальные шорт-листы Hugo, Nebula, Locus и Arthur C. Clarke за 2026 год на сайтах премий: по описаниям номинированных книг определяется, у скольких премий встречается каждая тема из themes.
+deadline: 2026-12-31
+geography: англоязычная художественная фантастика (весь мир)
+subject: science fiction genre trends 2026
+verification_source: thehugoawards.org, nebulas.sfwa.org, locusmag.com, clarkeaward.com
+evidence_for: Тема присутствует в шорт-листах 2026 года у двух и более премий; Тема часто встречается в обзорах и новинках профильных изданий в 2026 году; Среди номинантов по теме есть дебютные романы
+evidence_against: Тема встречается только в шорт-листе одной премии; Упоминания темы объясняются одной новинкой или одним событием; Описания номинированных книг не позволяют уверенно отнести их к теме
+
+================================================================
+ДОСТАТОЧНОСТЬ ДАННЫХ ДЛЯ ОТВЕТА НА ВОПРОС (совпадение слов из паспорта; это не доказательство факта, проверяй предложения)
+Засчитываются только тексты с доменов из verification_source: thehugoawards.org, nebulas.sfwa.org, locusmag.com, clarkeaward.com. Совпадения в других источниках помечены «сторонний источник» и не засчитаны.
+- Списки номинантов премий за 2026 год: не найдено
+- Подтверждение, что шорт-листы 2026 года уже опубликованы: не найдено
+
+================================================================
+ДИНАМИКА ТЕМ ПО МЕСЯЦАМ (подсчёт скриптом по заголовкам публикаций; не по текстам)
+Период: 2026-10-29 … 2026-11-28; половины делятся по дате 2026-11-13.
+Публикация может входить в несколько тем; повторы одного сюжета не склеены, число публикаций не равно числу сюжетов. Доля считается от всех собранных публикаций за ту же половину периода.
+Без даты: 0; вне периода: 0.
+Тема | 2026-10 | 2026-11 | 1-я половина (шт., доля) | 2-я половина (шт., доля) | пометка
+Solarpunk | 0 | 0 | 0, - | 0, - | мало данных
+Hopepunk | 0 | 0 | 0, - | 0, - | мало данных
+Cozy SF | 0 | 0 | 0, - | 0, - | мало данных
+LitRPG | 0 | 0 | 0, - | 0, - | мало данных
+Climate fiction | 0 | 0 | 0, - | 0, - | мало данных
+Biopunk | 0 | 0 | 0, - | 0, - | мало данных
+Afrofuturism | 0 | 0 | 0, - | 0, - | мало данных
+Decolonial SF | 0 | 0 | 0, - | 0, - | мало данных
+AI fiction | 0 | 0 | 0, - | 0, - | мало данных
+Post-apocalyptic | 0 | 0 | 0, - | 0, - | мало данных
+Space opera | 0 | 0 | 0, - | 0, - | мало данных
+Hard SF | 0 | 0 | 0, - | 0, - | мало данных
+Всего публикаций | 0 | 0 | 0 | 0 |
+Оговорка: данные собраны Google News окнами по датам, GDELT и RSS. RSS отдаёт только свежие записи, поэтому рост в последних месяцах может быть эффектом источников. Для выводов о росте сравнивай доли, а не только штуки, и не делай вывода при пометке «мало данных».
+
+================================================================
+ЗАПРОСЫ, ПО КОТОРЫМ СОБРАНЫ ДАННЫЕ
+- основной (en): "science fiction" novels | Google News: 0 (новых 0), GDELT: 0 (новых 0)
+- премии (en): ("Hugo Award" OR "Nebula Award" OR "Locus Award" OR "Clarke Award") shortlist | Google News: 0 (новых 0), GDELT: 0 (новых 0)
+- поджанры (en): (solarpunk OR cli-fi OR LitRPG OR hopepunk OR "cozy sci-fi") novels | Google News: 0 (новых 0), GDELT: 0 (новых 0)
+
+================================================================
+СТАТУС ДОПОЛНИТЕЛЬНЫХ ИСТОЧНИКОВ
+- RSS https://reactormag.com/feed/: ok: записей в ленте 0, по теме 0 (с полным текстом 0), старше периода 0, не по теме 0
+- RSS https://www.sffworld.com/feed/: ok: записей в ленте 0, по теме 0 (с полным текстом 0), старше периода 0, не по теме 0
+- Страница https://nebulas.sfwa.org/9192-2/: ok: 818 знаков
+- Страница https://clarkeaward.com/: ok: 818 знаков
+- Страница https://www.scifinow.co.uk/books/shortlist-for-2026-arthur-c-clarke-award-announced/: ok: 818 знаков
+
+================================================================
+ДОКУМЕНТЫ РЕГУЛЯТОРОВ И ОФИЦИАЛЬНЫЕ СТРАНИЦЫ (первоисточники; важнее пересказов в СМИ)
+- [Nebula Awards 2026 (финалисты)] Article
+    https://nebulas.sfwa.org/9192-2/
+    Числа и факты (автоизвлечение, проверять):
+     - Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.
+    Текст страницы: Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.
+- [Arthur C. Clarke Award (сайт премии)] Article
+    https://clarkeaward.com/
+    Числа и факты (автоизвлечение, проверять):
+     - Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.
+    Текст страницы: Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.
+- [Clarke Award 2026 (шорт-лист, SciFiNow)] Article
+    https://www.scifinow.co.uk/books/shortlist-for-2026-arthur-c-clarke-award-announced/
+    Числа и факты (автоизвлечение, проверять):
+     - Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered.
+    Текст страницы: Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail. Analysts told reporters that “The camera market will recover faster than anyone expected this year” and gave more detail.
+
+================================================================
+СОБЫТИЯ ИЗ НОВОСТЕЙ (период 30 дн.; показано 0 из 0: до 12 на тему по числу источников и все события из блока достаточности; остальные есть в JSON-отчёте)

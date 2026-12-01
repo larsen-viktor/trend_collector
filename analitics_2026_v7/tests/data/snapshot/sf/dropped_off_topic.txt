@@ -1,0 +1,71 @@
+ОТСЕЯНО КАК НЕ ПО ТЕМЕ (must_have). Проверь, не ушло ли нужное; при необходимости расширь must_have.
+
+== GDELT ==
+2026-11-05 | a.example | Camera sales rise in Q3 for major makers
+2026-11-06 | b.example | Lens prices fall after weak demand
+2026-11-07 | c.example | Football lottery news about a camera
+2026-11-07 | d.example | Weather report for the weekend
+2026-11-08 | e.example | Камеры подешевели в магазинах города
+2026-11-05 | f.example | Camera sales rise in Q3 for major makers
+2026-11-09 | g.example | Mirrorless camera market grows to $33M
+2026-11-05 | a.example | Camera sales rise in Q3 for major makers
+2026-11-06 | b.example | Lens prices fall after weak demand
+2026-11-07 | c.example | Football lottery news about a camera
+2026-11-07 | d.example | Weather report for the weekend
+2026-11-08 | e.example | Камеры подешевели в магазинах города
+2026-11-05 | f.example | Camera sales rise in Q3 for major makers
+2026-11-09 | g.example | Mirrorless camera market grows to $33M
+2026-11-05 | a.example | Camera sales rise in Q3 for major makers
+2026-11-06 | b.example | Lens prices fall after weak demand
+2026-11-07 | c.example | Football lottery news about a camera
+2026-11-07 | d.example | Weather report for the weekend
+2026-11-08 | e.example | Камеры подешевели в магазинах города
+2026-11-05 | f.example | Camera sales rise in Q3 for major makers
+2026-11-09 | g.example | Mirrorless camera market grows to $33M
+
+== GOOGLE NEWS (с повторами по окнам) ==
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X
+2026-11-17 | Reuters | Camera sales rise - Reuters
+2026-11-16 | BBC | Lens makers cut prices - BBC
+2026-11-16 | X | Football camera gossip lottery - X

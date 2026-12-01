@@ -1,0 +1,1684 @@
+{
+  "version": "20.0",
+  "schema_version": "1.0",
+  "run_id": "20261128T120000Z_188a93a1",
+  "passport": {
+    "forecast_question": "Есть ли хотя бы одна тема-кандидат из блока themes, которая встречается в шорт-листах 2026 года минимум у двух из четырёх премий (Hugo, Nebula, Locus, Arthur C. Clarke)?",
+    "resolution_criterion": "Официальные шорт-листы Hugo, Nebula, Locus и Arthur C. Clarke за 2026 год на сайтах премий: по описаниям номинированных книг определяется, у скольких премий встречается каждая тема из themes.",
+    "deadline": "2026-12-31",
+    "geography": "англоязычная художественная фантастика (весь мир)",
+    "subject": "science fiction genre trends 2026",
+    "verification_source": "thehugoawards.org, nebulas.sfwa.org, locusmag.com, clarkeaward.com",
+    "search_query": "\"science fiction\" novels",
+    "search_queries": [
+      {
+        "label": "основной",
+        "lang": "en",
+        "query": "\"science fiction\" novels"
+      },
+      {
+        "label": "премии",
+        "lang": "en",
+        "query": "(\"Hugo Award\" OR \"Nebula Award\" OR \"Locus Award\" OR \"Clarke Award\") shortlist"
+      },
+      {
+        "label": "поджанры",
+        "lang": "en",
+        "query": "(solarpunk OR cli-fi OR LitRPG OR hopepunk OR \"cozy sci-fi\") novels"
+      }
+    ],
+    "entities": [
+      "Hugo Award",
+      "Nebula Award",
+      "Locus Award",
+      "Arthur C. Clarke Award",
+      "Reactor",
+      "Locus Magazine",
+      "Publishers Weekly",
+      "SFFWorld"
+    ],
+    "aliases": [
+      "sci-fi",
+      "SF",
+      "SFF",
+      "speculative fiction"
+    ],
+    "exclude_terms": [
+      "fantasy football",
+      "syfy",
+      "science fiction channel",
+      "movie adaptation",
+      "video game"
+    ],
+    "must_have": [
+      [
+        "science fiction",
+        "sci-fi",
+        "speculative fiction",
+        "fantasy",
+        "Hugo",
+        "Nebula",
+        "Locus",
+        "Clarke"
+      ],
+      [
+        "novel",
+        "book",
+        "author",
+        "shortlist",
+        "finalist",
+        "anthology",
+        "fiction",
+        "story"
+      ]
+    ],
+    "themes": {
+      "Solarpunk": [
+        "solarpunk"
+      ],
+      "Hopepunk": [
+        "hopepunk"
+      ],
+      "Cozy SF": [
+        "cozy sci"
+      ],
+      "LitRPG": [
+        "litrpg"
+      ],
+      "Climate fiction": [
+        "cli-fi",
+        "climate fiction"
+      ],
+      "Biopunk": [
+        "biopunk"
+      ],
+      "Afrofuturism": [
+        "afrofuturis",
+        "african futurism"
+      ],
+      "Decolonial SF": [
+        "decolonial"
+      ],
+      "AI fiction": [
+        "artificial intelligence",
+        "ai fiction"
+      ],
+      "Post-apocalyptic": [
+        "post-apocalypt",
+        "postapocalypt"
+      ],
+      "Space opera": [
+        "space opera"
+      ],
+      "Hard SF": [
+        "hard sci",
+        "hard science fiction"
+      ]
+    },
+    "required_data": [
+      {
+        "name": "Списки номинантов премий за 2026 год",
+        "groups": [
+          [
+            "Hugo",
+            "Nebula",
+            "Locus",
+            "Clarke"
+          ],
+          [
+            "shortlist",
+            "finalists",
+            "nominees",
+            "nominated"
+          ]
+        ]
+      },
+      {
+        "name": "Подтверждение, что шорт-листы 2026 года уже опубликованы",
+        "completion": true,
+        "groups": [
+          [
+            "shortlist",
+            "finalists",
+            "nominees"
+          ],
+          [
+            "announced",
+            "released",
+            "revealed",
+            "2026"
+          ]
+        ]
+      }
+    ],
+    "rss_feeds": [
+      {
+        "url": "https://reactormag.com/feed/",
+        "label": "Reactor (Tor.com)"
+      },
+      {
+        "url": "https://www.sffworld.com/feed/",
+        "label": "SFFWorld"
+      }
+    ],
+    "official_pages": [
+      {
+        "url": "https://nebulas.sfwa.org/9192-2/",
+        "label": "Nebula Awards 2026 (финалисты)"
+      },
+      {
+        "url": "https://clarkeaward.com/",
+        "label": "Arthur C. Clarke Award (сайт премии)"
+      },
+      {
+        "url": "https://www.scifinow.co.uk/books/shortlist-for-2026-arthur-c-clarke-award-announced/",
+        "label": "Clarke Award 2026 (шорт-лист, SciFiNow)"
+      }
+    ],
+    "federal_register_queries": [],
+    "launch_library": null,
+    "prediction_markets": [],
+    "site_searches": [],
+    "evidence_for": [
+      "Тема присутствует в шорт-листах 2026 года у двух и более премий",
+      "Тема часто встречается в обзорах и новинках профильных изданий в 2026 году",
+      "Среди номинантов по теме есть дебютные романы"
+    ],
+    "evidence_against": [
+      "Тема встречается только в шорт-листе одной премии",
+      "Упоминания темы объясняются одной новинкой или одним событием",
+      "Описания номинированных книг не позволяют уверенно отнести их к теме"
+    ],
+    "historical_reference_group": "",
+    "collection_days": 325,
+    "languages": [],
+    "bing_news": false,
+    "desired_data": [],
+    "trusted_domains": [],
+    "research_directions": {
+      "main": [],
+      "additional": [],
+      "background": []
+    },
+    "passport_version": "1.0",
+    "created_at": "2026-11-28T12:00:00+00:00",
+    "passport_id": "science_fiction_genre_trends_2026_20261128_120000",
+    "passport_file": "<TMP>\\passports\\passport_science_fiction_genre_trends_2026_20261128_120000.json"
+  },
+  "source_registry": {
+    "gdelt": {
+      "kind": "publication_and_timeseries",
+      "enabled_by_default": true
+    },
+    "google_news": {
+      "kind": "publication",
+      "enabled_by_default": true
+    },
+    "wikipedia": {
+      "kind": "timeseries",
+      "enabled_by_default": false
+    }
+  },
+  "normalized_records": [],
+  "events": [],
+  "fulltext_summary": {},
+  "fulltext_log": [],
+  "data_sufficiency": [
+    {
+      "name": "Списки номинантов премий за 2026 год",
+      "status": "не найдено",
+      "evidence": [],
+      "counted": false,
+      "in_text": [],
+      "in_titles": [],
+      "ids": []
+    },
+    {
+      "name": "Подтверждение, что шорт-листы 2026 года уже опубликованы",
+      "status": "не найдено",
+      "evidence": [],
+      "counted": false,
+      "in_text": [],
+      "in_titles": [],
+      "ids": []
+    }
+  ],
+  "trusted_domains": [
+    "thehugoawards.org",
+    "nebulas.sfwa.org",
+    "locusmag.com",
+    "clarkeaward.com"
+  ],
+  "theme_trends": {
+    "period": [
+      "2026-10-29",
+      "2026-11-28"
+    ],
+    "mid": "2026-11-13",
+    "months": [
+      "2026-10",
+      "2026-11"
+    ],
+    "rows": {
+      "Solarpunk": [
+        0,
+        0
+      ],
+      "Hopepunk": [
+        0,
+        0
+      ],
+      "Cozy SF": [
+        0,
+        0
+      ],
+      "LitRPG": [
+        0,
+        0
+      ],
+      "Climate fiction": [
+        0,
+        0
+      ],
+      "Biopunk": [
+        0,
+        0
+      ],
+      "Afrofuturism": [
+        0,
+        0
+      ],
+      "Decolonial SF": [
+        0,
+        0
+      ],
+      "AI fiction": [
+        0,
+        0
+      ],
+      "Post-apocalyptic": [
+        0,
+        0
+      ],
+      "Space opera": [
+        0,
+        0
+      ],
+      "Hard SF": [
+        0,
+        0
+      ]
+    },
+    "total": [
+      0,
+      0
+    ],
+    "halves": {
+      "Solarpunk": [
+        0,
+        0
+      ],
+      "Hopepunk": [
+        0,
+        0
+      ],
+      "Cozy SF": [
+        0,
+        0
+      ],
+      "LitRPG": [
+        0,
+        0
+      ],
+      "Climate fiction": [
+        0,
+        0
+      ],
+      "Biopunk": [
+        0,
+        0
+      ],
+      "Afrofuturism": [
+        0,
+        0
+      ],
+      "Decolonial SF": [
+        0,
+        0
+      ],
+      "AI fiction": [
+        0,
+        0
+      ],
+      "Post-apocalyptic": [
+        0,
+        0
+      ],
+      "Space opera": [
+        0,
+        0
+      ],
+      "Hard SF": [
+        0,
+        0
+      ]
+    },
+    "total_halves": [
+      0,
+      0
+    ],
+    "undated": 0,
+    "outside_period": 0
+  },
+  "other_theme_terms": {
+    "events_without_theme": 0,
+    "words": [],
+    "pairs": []
+  },
+  "queries": [
+    "- основной (en): \"science fiction\" novels | Google News: 0 (новых 0), GDELT: 0 (новых 0)",
+    "- премии (en): (\"Hugo Award\" OR \"Nebula Award\" OR \"Locus Award\" OR \"Clarke Award\") shortlist | Google News: 0 (новых 0), GDELT: 0 (новых 0)",
+    "- поджанры (en): (solarpunk OR cli-fi OR LitRPG OR hopepunk OR \"cozy sci-fi\") novels | Google News: 0 (новых 0), GDELT: 0 (новых 0)"
+  ],
+  "manual_docs": [],
+  "extra_sources": {
+    "documents": [
+      {
+        "label": "Nebula Awards 2026 (финалисты)",
+        "name": "Article",
+        "url": "https://nebulas.sfwa.org/9192-2/",
+        "date": "",
+        "kind": "official",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers": [
+          "12%",
+          "3 million"
+        ]
+      },
+      {
+        "label": "Arthur C. Clarke Award (сайт премии)",
+        "name": "Article",
+        "url": "https://clarkeaward.com/",
+        "date": "",
+        "kind": "official",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers": [
+          "12%",
+          "3 million"
+        ]
+      },
+      {
+        "label": "Clarke Award 2026 (шорт-лист, SciFiNow)",
+        "name": "Article",
+        "url": "https://www.scifinow.co.uk/books/shortlist-for-2026-arthur-c-clarke-award-announced/",
+        "date": "",
+        "kind": "official",
+        "facts": [
+          "Camera shipments rose 12% to 3 million units in the quarter, the lens maker said, as demand for cameras recovered."
+        ],
+        "numbers": [
+          "12%",
+          "3 million"
+        ]
+      }
+    ],
+    "schedule": [],
+    "markets": [],
+    "status": [
+      [
+        "RSS https://reactormag.com/feed/",
+        "ok: записей в ленте 0, по теме 0 (с полным текстом 0), старше периода 0, не по теме 0"
+      ],
+      [
+        "RSS https://www.sffworld.com/feed/",
+        "ok: записей в ленте 0, по теме 0 (с полным текстом 0), старше периода 0, не по теме 0"
+      ],
+      [
+        "Страница https://nebulas.sfwa.org/9192-2/",
+        "ok: 818 знаков"
+      ],
+      [
+        "Страница https://clarkeaward.com/",
+        "ok: 818 знаков"
+      ],
+      [
+        "Страница https://www.scifinow.co.uk/books/shortlist-for-2026-arthur-c-clarke-award-announced/",
+        "ok: 818 знаков"
+      ]
+    ]
+  },
+  "numeric_series": [
+    {
+      "series_id": "gdelt_timelinevol",
+      "source_id": "gdelt",
+      "metric": "timelinevol",
+      "entity": "search_query",
+      "unit": "source_defined",
+      "observations": [
+        {
+          "date": "20261101T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261102T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261103T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261104T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261105T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261106T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261107T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261108T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261109T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261110T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261111T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261112T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261113T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261114T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261115T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261116T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261117T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261118T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261119T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261120T000000Z",
+          "value": 31.0
+        },
+        {
+          "date": "20261121T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261122T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261123T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261124T000000Z",
+          "value": 1.0
+        },
+        {
+          "date": "20261125T000000Z",
+          "value": 2.0
+        },
+        {
+          "date": "20261126T000000Z",
+          "value": 3.0
+        },
+        {
+          "date": "20261127T000000Z",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "series_id": "wikipedia_views_canon",
+      "source_id": "wikipedia",
+      "metric": "pageviews",
+      "entity": "Canon",
+      "unit": "views_per_day",
+      "observations": [
+        {
+          "date": "20261101",
+          "value": 103
+        },
+        {
+          "date": "20261102",
+          "value": 106
+        },
+        {
+          "date": "20261103",
+          "value": 109
+        },
+        {
+          "date": "20261104",
+          "value": 112
+        },
+        {
+          "date": "20261105",
+          "value": 115
+        },
+        {
+          "date": "20261106",
+          "value": 118
+        },
+        {
+          "date": "20261107",
+          "value": 121
+        },
+        {
+          "date": "20261108",
+          "value": 124
+        },
+        {
+          "date": "20261109",
+          "value": 127
+        },
+        {
+          "date": "20261110",
+          "value": 130
+        },
+        {
+          "date": "20261111",
+          "value": 133
+        },
+        {
+          "date": "20261112",
+          "value": 136
+        },
+        {
+          "date": "20261113",
+          "value": 139
+        },
+        {
+          "date": "20261114",
+          "value": 142
+        },
+        {
+          "date": "20261115",
+          "value": 145
+        },
+        {
+          "date": "20261116",
+          "value": 148
+        },
+        {
+          "date": "20261117",
+          "value": 151
+        },
+        {
+          "date": "20261118",
+          "value": 154
+        },
+        {
+          "date": "20261119",
+          "value": 157
+        }
+      ]
+    },
+    {
+      "series_id": "wikipedia_views_nikon",
+      "source_id": "wikipedia",
+      "metric": "pageviews",
+      "entity": "Nikon",
+      "unit": "views_per_day",
+      "observations": [
+        {
+          "date": "20261101",
+          "value": 103
+        },
+        {
+          "date": "20261102",
+          "value": 106
+        },
+        {
+          "date": "20261103",
+          "value": 109
+        },
+        {
+          "date": "20261104",
+          "value": 112
+        },
+        {
+          "date": "20261105",
+          "value": 115
+        },
+        {
+          "date": "20261106",
+          "value": 118
+        },
+        {
+          "date": "20261107",
+          "value": 121
+        },
+        {
+          "date": "20261108",
+          "value": 124
+        },
+        {
+          "date": "20261109",
+          "value": 127
+        },
+        {
+          "date": "20261110",
+          "value": 130
+        },
+        {
+          "date": "20261111",
+          "value": 133
+        },
+        {
+          "date": "20261112",
+          "value": 136
+        },
+        {
+          "date": "20261113",
+          "value": 139
+        },
+        {
+          "date": "20261114",
+          "value": 142
+        },
+        {
+          "date": "20261115",
+          "value": 145
+        },
+        {
+          "date": "20261116",
+          "value": 148
+        },
+        {
+          "date": "20261117",
+          "value": 151
+        },
+        {
+          "date": "20261118",
+          "value": 154
+        },
+        {
+          "date": "20261119",
+          "value": 157
+        }
+      ]
+    },
+    {
+      "series_id": "wikipedia_views_sony",
+      "source_id": "wikipedia",
+      "metric": "pageviews",
+      "entity": "Sony",
+      "unit": "views_per_day",
+      "observations": [
+        {
+          "date": "20261101",
+          "value": 103
+        },
+        {
+          "date": "20261102",
+          "value": 106
+        },
+        {
+          "date": "20261103",
+          "value": 109
+        },
+        {
+          "date": "20261104",
+          "value": 112
+        },
+        {
+          "date": "20261105",
+          "value": 115
+        },
+        {
+          "date": "20261106",
+          "value": 118
+        },
+        {
+          "date": "20261107",
+          "value": 121
+        },
+        {
+          "date": "20261108",
+          "value": 124
+        },
+        {
+          "date": "20261109",
+          "value": 127
+        },
+        {
+          "date": "20261110",
+          "value": 130
+        },
+        {
+          "date": "20261111",
+          "value": 133
+        },
+        {
+          "date": "20261112",
+          "value": 136
+        },
+        {
+          "date": "20261113",
+          "value": 139
+        },
+        {
+          "date": "20261114",
+          "value": 142
+        },
+        {
+          "date": "20261115",
+          "value": 145
+        },
+        {
+          "date": "20261116",
+          "value": 148
+        },
+        {
+          "date": "20261117",
+          "value": 151
+        },
+        {
+          "date": "20261118",
+          "value": 154
+        },
+        {
+          "date": "20261119",
+          "value": 157
+        }
+      ]
+    }
+  ],
+  "topic": "science fiction genre trends 2026",
+  "gdelt_query": "\"science fiction\" novels",
+  "google_news_query": "\"science fiction\" novels",
+  "created": "2026-11-28T12:00:00+00:00",
+  "digest": {
+    "topic": "science fiction genre trends 2026",
+    "gdelt_query": "\"science fiction\" novels",
+    "google_news_query": "\"science fiction\" novels",
+    "period_days": 30,
+    "created_utc": "2026-11-28T12:00:00+00:00",
+    "current_run_only": true,
+    "gdelt": {
+      "received": 21,
+      "usable_records": 0,
+      "archive_inserted": 0,
+      "excluded": 0,
+      "excluded_by_term": {},
+      "off_topic": 21,
+      "sample_date_range": [
+        null,
+        null
+      ],
+      "top_domains": [],
+      "repeated_titles": [],
+      "similar_title_candidates": [],
+      "top_title_words": [],
+      "timeline_volume_points": 27,
+      "timeline_tone_points": 0,
+      "timeline_volume_spikes": [
+        {
+          "metric": "timelinevol",
+          "date": "20261120T000000Z",
+          "value": 31.0
+        }
+      ]
+    },
+    "google_news": {
+      "unique_records": 0,
+      "archive_inserted": 0,
+      "excluded": 0,
+      "excluded_by_term": {},
+      "off_topic": 45,
+      "sources": 0,
+      "top_sources": [],
+      "by_day": {},
+      "description_quality": {
+        "additional_text": 0,
+        "title_duplicate": 0,
+        "empty": 0
+      },
+      "repeated_titles": [],
+      "similar_title_candidates": [],
+      "windows": [
+        {
+          "start": "2026-10-30",
+          "end_exclusive": "2026-11-06",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-06",
+          "end_exclusive": "2026-11-13",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-13",
+          "end_exclusive": "2026-11-20",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-20",
+          "end_exclusive": "2026-11-27",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-11-27",
+          "end_exclusive": "2026-11-29",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "основной"
+        },
+        {
+          "start": "2026-10-30",
+          "end_exclusive": "2026-11-06",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "премии"
+        },
+        {
+          "start": "2026-11-06",
+          "end_exclusive": "2026-11-13",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "премии"
+        },
+        {
+          "start": "2026-11-13",
+          "end_exclusive": "2026-11-20",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "премии"
+        },
+        {
+          "start": "2026-11-20",
+          "end_exclusive": "2026-11-27",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "премии"
+        },
+        {
+          "start": "2026-11-27",
+          "end_exclusive": "2026-11-29",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "премии"
+        },
+        {
+          "start": "2026-10-30",
+          "end_exclusive": "2026-11-06",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "поджанры"
+        },
+        {
+          "start": "2026-11-06",
+          "end_exclusive": "2026-11-13",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "поджанры"
+        },
+        {
+          "start": "2026-11-13",
+          "end_exclusive": "2026-11-20",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "поджанры"
+        },
+        {
+          "start": "2026-11-20",
+          "end_exclusive": "2026-11-27",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "поджанры"
+        },
+        {
+          "start": "2026-11-27",
+          "end_exclusive": "2026-11-29",
+          "received": 3,
+          "at_limit": false,
+          "error": null,
+          "query": "поджанры"
+        }
+      ],
+      "any_window_at_limit": false,
+      "coverage_date_range": [
+        null,
+        null
+      ]
+    },
+    "wikipedia": {
+      "articles": {
+        "Canon": 2470,
+        "Nikon": 2470,
+        "Sony": 2470
+      },
+      "total_views": 7410
+    },
+    "interpretation_limits": [
+      "Отчёт содержит только записи текущего запуска; SQLite используется как архив.",
+      "GDELT ArtList — ограниченная выборка публикаций, а не полный перечень материалов за период.",
+      "GDELT seendate — время обнаружения материала системой GDELT, не обязательно дата публикации.",
+      "Google News RSS может ограничивать выдачу и ранжировать результаты; интервалы не гарантируют полноту.",
+      "Описание Google News — краткий фрагмент, а не полный текст статьи.",
+      "Повторяющиеся и похожие заголовки требуют проверки ссылок; сходство не доказывает перепечатку.",
+      "Число публикаций и просмотры Wikipedia не измеряют объём финансирования, число закрытых проектов или инвестиционные потоки.",
+      "Скрипт не делает вывод о подтверждении гипотезы: он предоставляет материал для анализа."
+    ]
+  },
+  "gdelt_articles": [],
+  "gdelt_timeline": [
+    {
+      "metric": "timelinevol",
+      "date": "20261101T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261102T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261103T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261104T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261105T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261106T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261107T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261108T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261109T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261110T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261111T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261112T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261113T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261114T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261115T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261116T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261117T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261118T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261119T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261120T000000Z",
+      "value": 31.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261121T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261122T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261123T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261124T000000Z",
+      "value": 1.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261125T000000Z",
+      "value": 2.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261126T000000Z",
+      "value": 3.0
+    },
+    {
+      "metric": "timelinevol",
+      "date": "20261127T000000Z",
+      "value": 1.0
+    }
+  ],
+  "google_news": [],
+  "google_news_windows": [
+    {
+      "start": "2026-10-30",
+      "end_exclusive": "2026-11-06",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-06",
+      "end_exclusive": "2026-11-13",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-13",
+      "end_exclusive": "2026-11-20",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-20",
+      "end_exclusive": "2026-11-27",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-11-27",
+      "end_exclusive": "2026-11-29",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "основной"
+    },
+    {
+      "start": "2026-10-30",
+      "end_exclusive": "2026-11-06",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "премии"
+    },
+    {
+      "start": "2026-11-06",
+      "end_exclusive": "2026-11-13",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "премии"
+    },
+    {
+      "start": "2026-11-13",
+      "end_exclusive": "2026-11-20",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "премии"
+    },
+    {
+      "start": "2026-11-20",
+      "end_exclusive": "2026-11-27",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "премии"
+    },
+    {
+      "start": "2026-11-27",
+      "end_exclusive": "2026-11-29",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "премии"
+    },
+    {
+      "start": "2026-10-30",
+      "end_exclusive": "2026-11-06",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "поджанры"
+    },
+    {
+      "start": "2026-11-06",
+      "end_exclusive": "2026-11-13",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "поджанры"
+    },
+    {
+      "start": "2026-11-13",
+      "end_exclusive": "2026-11-20",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "поджанры"
+    },
+    {
+      "start": "2026-11-20",
+      "end_exclusive": "2026-11-27",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "поджанры"
+    },
+    {
+      "start": "2026-11-27",
+      "end_exclusive": "2026-11-29",
+      "received": 3,
+      "at_limit": false,
+      "error": null,
+      "query": "поджанры"
+    }
+  ],
+  "wikipedia_views": {
+    "Canon": [
+      {
+        "date": "20261101",
+        "views": 103
+      },
+      {
+        "date": "20261102",
+        "views": 106
+      },
+      {
+        "date": "20261103",
+        "views": 109
+      },
+      {
+        "date": "20261104",
+        "views": 112
+      },
+      {
+        "date": "20261105",
+        "views": 115
+      },
+      {
+        "date": "20261106",
+        "views": 118
+      },
+      {
+        "date": "20261107",
+        "views": 121
+      },
+      {
+        "date": "20261108",
+        "views": 124
+      },
+      {
+        "date": "20261109",
+        "views": 127
+      },
+      {
+        "date": "20261110",
+        "views": 130
+      },
+      {
+        "date": "20261111",
+        "views": 133
+      },
+      {
+        "date": "20261112",
+        "views": 136
+      },
+      {
+        "date": "20261113",
+        "views": 139
+      },
+      {
+        "date": "20261114",
+        "views": 142
+      },
+      {
+        "date": "20261115",
+        "views": 145
+      },
+      {
+        "date": "20261116",
+        "views": 148
+      },
+      {
+        "date": "20261117",
+        "views": 151
+      },
+      {
+        "date": "20261118",
+        "views": 154
+      },
+      {
+        "date": "20261119",
+        "views": 157
+      }
+    ],
+    "Nikon": [
+      {
+        "date": "20261101",
+        "views": 103
+      },
+      {
+        "date": "20261102",
+        "views": 106
+      },
+      {
+        "date": "20261103",
+        "views": 109
+      },
+      {
+        "date": "20261104",
+        "views": 112
+      },
+      {
+        "date": "20261105",
+        "views": 115
+      },
+      {
+        "date": "20261106",
+        "views": 118
+      },
+      {
+        "date": "20261107",
+        "views": 121
+      },
+      {
+        "date": "20261108",
+        "views": 124
+      },
+      {
+        "date": "20261109",
+        "views": 127
+      },
+      {
+        "date": "20261110",
+        "views": 130
+      },
+      {
+        "date": "20261111",
+        "views": 133
+      },
+      {
+        "date": "20261112",
+        "views": 136
+      },
+      {
+        "date": "20261113",
+        "views": 139
+      },
+      {
+        "date": "20261114",
+        "views": 142
+      },
+      {
+        "date": "20261115",
+        "views": 145
+      },
+      {
+        "date": "20261116",
+        "views": 148
+      },
+      {
+        "date": "20261117",
+        "views": 151
+      },
+      {
+        "date": "20261118",
+        "views": 154
+      },
+      {
+        "date": "20261119",
+        "views": 157
+      }
+    ],
+    "Sony": [
+      {
+        "date": "20261101",
+        "views": 103
+      },
+      {
+        "date": "20261102",
+        "views": 106
+      },
+      {
+        "date": "20261103",
+        "views": 109
+      },
+      {
+        "date": "20261104",
+        "views": 112
+      },
+      {
+        "date": "20261105",
+        "views": 115
+      },
+      {
+        "date": "20261106",
+        "views": 118
+      },
+      {
+        "date": "20261107",
+        "views": 121
+      },
+      {
+        "date": "20261108",
+        "views": 124
+      },
+      {
+        "date": "20261109",
+        "views": 127
+      },
+      {
+        "date": "20261110",
+        "views": 130
+      },
+      {
+        "date": "20261111",
+        "views": 133
+      },
+      {
+        "date": "20261112",
+        "views": 136
+      },
+      {
+        "date": "20261113",
+        "views": 139
+      },
+      {
+        "date": "20261114",
+        "views": 142
+      },
+      {
+        "date": "20261115",
+        "views": 145
+      },
+      {
+        "date": "20261116",
+        "views": 148
+      },
+      {
+        "date": "20261117",
+        "views": 151
+      },
+      {
+        "date": "20261118",
+        "views": 154
+      },
+      {
+        "date": "20261119",
+        "views": 157
+      }
+    ]
+  },
+  "diagnostics": {
+    "gdelt_artlist": {
+      "status": 200,
+      "error": null
+    },
+    "gdelt_artlist_by_query": [
+      {
+        "query": "основной",
+        "diagnostic": {
+          "status": 200,
+          "error": null
+        }
+      },
+      {
+        "query": "премии",
+        "diagnostic": {
+          "status": 200,
+          "error": null
+        }
+      },
+      {
+        "query": "поджанры",
+        "diagnostic": {
+          "status": 200,
+          "error": null
+        }
+      }
+    ],
+    "gdelt_timeline": [
+      {
+        "status": 200,
+        "error": null,
+        "metric": "timelinevol"
+      }
+    ],
+    "google_news": [
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-10-30",
+        "window_end_exclusive": "2026-11-06",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-06",
+        "window_end_exclusive": "2026-11-13",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-13",
+        "window_end_exclusive": "2026-11-20",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-20",
+        "window_end_exclusive": "2026-11-27",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-27",
+        "window_end_exclusive": "2026-11-29",
+        "query_label": "основной"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-10-30",
+        "window_end_exclusive": "2026-11-06",
+        "query_label": "премии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-06",
+        "window_end_exclusive": "2026-11-13",
+        "query_label": "премии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-13",
+        "window_end_exclusive": "2026-11-20",
+        "query_label": "премии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-20",
+        "window_end_exclusive": "2026-11-27",
+        "query_label": "премии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-27",
+        "window_end_exclusive": "2026-11-29",
+        "query_label": "премии"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-10-30",
+        "window_end_exclusive": "2026-11-06",
+        "query_label": "поджанры"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-06",
+        "window_end_exclusive": "2026-11-13",
+        "query_label": "поджанры"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-13",
+        "window_end_exclusive": "2026-11-20",
+        "query_label": "поджанры"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-20",
+        "window_end_exclusive": "2026-11-27",
+        "query_label": "поджанры"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "window_start": "2026-11-27",
+        "window_end_exclusive": "2026-11-29",
+        "query_label": "поджанры"
+      }
+    ],
+    "wikipedia": [
+      {
+        "status": 200,
+        "error": null,
+        "article": "Canon"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "article": "Nikon"
+      },
+      {
+        "status": 200,
+        "error": null,
+        "article": "Sony"
+      }
+    ]
+  }
+}
